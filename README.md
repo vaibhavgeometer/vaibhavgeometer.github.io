@@ -1,28 +1,28 @@
-# Vaibhav Priyadarshi — Academic & Examination Portals (IIT JAM, Semester Exams & UNPG Results) 📐🎓
+# Vaibhav Priyadarshi — Portfolio & Academic Portals (IIT JAM, UNPG BSc & CUET-PG) 📐🎓
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Main Portfolio](https://img.shields.io/badge/Portfolio-vaibhavgeometer.github.io-blue?logo=github)](https://vaibhavgeometer.github.io/)
 [![Academic Hub](https://img.shields.io/badge/Academic%20Hub-vaibhavgeometer.github.io%2Facademic-indigo?logo=github)](https://vaibhavgeometer.github.io/academic/)
-[![JAM Live Portal](https://img.shields.io/badge/JAM%20Portal-vaibhavgeometer.github.io%2FJAM-success?logo=github)](https://vaibhavgeometer.github.io/JAM/)
-[![PYQ Tracker](https://img.shields.io/badge/PYQ%20Tracker-885%20PYQs%20%26%205--Tier%20Difficulty-brightgreen.svg)](https://vaibhavgeometer.github.io/JAM/)
-[![Study Analytics](https://img.shields.io/badge/Study%20Analytics-Streaks%20%26%20Topic%20Mastery-blueviolet.svg)](https://vaibhavgeometer.github.io/JAM/)
+[![JAM Live Portal](https://img.shields.io/badge/JAM%20Portal-vaibhavgeometer.github.io%2Facademic%2FJAM-success?logo=github)](https://vaibhavgeometer.github.io/academic/JAM/)
+[![PYQ Tracker](https://img.shields.io/badge/PYQ%20Tracker-885%20PYQs%20%26%205--Tier%20Difficulty-brightgreen.svg)](https://vaibhavgeometer.github.io/academic/JAM/#pyq-tracker)
+[![Study Analytics](https://img.shields.io/badge/Study%20Analytics-Streaks%20%26%20Topic%20Mastery-blueviolet.svg)](https://vaibhavgeometer.github.io/academic/JAM/)
 [![22-Year Analytics](https://img.shields.io/badge/22--Year%20Analytics-885%20PYQs%20Report-orange.svg)](academic/JAM/analytics/)
-[![Semester Exams](https://img.shields.io/badge/Semester%20Exams-BSc%20Math%20%26%20Physics-10b981.svg)](academic/semester-exams/)
-[![Semester Papers](https://img.shields.io/badge/Semester%20Papers-15%20Official%20Papers-success.svg)](academic/semester-exams/)
-[![Semester MCQs](https://img.shields.io/badge/Semester%20MCQs-750%20Questions-blue.svg)](academic/semester-exams/)
-[![Video Solutions](https://img.shields.io/badge/Video%20Solutions-16%20YouTube%20Walkthroughs-red.svg?logo=youtube)](academic/semester-exams/#videos)
-[![UNPG Results](https://img.shields.io/badge/UNPG%20Results-BSc%20Math%202024--2028-0ea5e9.svg)](academic/unpg-results/)
+[![UNPG Portal](https://img.shields.io/badge/UNPG%20Portal-BSc%20Math%202024--2028-10b981.svg)](academic/UNPG/)
+[![Semester Papers](https://img.shields.io/badge/Semester%20Papers-15%20Official%20Papers-success.svg)](academic/UNPG/)
+[![Semester MCQs](https://img.shields.io/badge/Semester%20MCQs-750%20Questions-blue.svg)](academic/UNPG/)
+[![Video Solutions](https://img.shields.io/badge/Video%20Solutions-16%20YouTube%20Walkthroughs-red.svg?logo=youtube)](academic/UNPG/#videos)
+[![UNPG Results](https://img.shields.io/badge/UNPG%20Results-70%20Students%20%28Sem%20I--IV%29-0ea5e9.svg)](academic/UNPG/#results)
 [![MathJax](https://img.shields.io/badge/MathJax-3.x%20(SVG)-orange.svg)](https://www.mathjax.org/)
 [![Pure Web](https://img.shields.io/badge/Vanilla-HTML5%20%7C%20CSS3%20%7C%20ES6+-informational.svg)](https://developer.mozilla.org/)
-[![Mock Tests](https://img.shields.io/badge/Mock%20Tests-58%20Total%20Suites-purple.svg)](https://vaibhavgeometer.github.io/JAM/)
-[![Mock PDFs](https://img.shields.io/badge/Mock%20Test%20PDFs-56%20Publication%20PDFs-indigo.svg)](academic/JAM/assets/Mock%20Tests_PDF/mock_tests_manifest.json)
+[![Mock Tests](https://img.shields.io/badge/Mock%20Tests-58%20Total%20Suites-purple.svg)](https://vaibhavgeometer.github.io/academic/JAM/)
+[![Mock PDFs](https://img.shields.io/badge/Mock%20Test%20PDFs-59%20Publication%20PDFs-indigo.svg)](academic/JAM/assets/Mock%20Tests_PDF/mock_tests_manifest.json)
 [![PYQ Archive](https://img.shields.io/badge/PYQs-885%20Official%20Questions-brightgreen.svg)](academic/JAM/assets/iit_jam_pyqs_categorized.json)
 [![CUET-PG Archive](https://img.shields.io/badge/CUET--PG-2024--2026%20Papers-teal.svg)](academic/CUET-PG/)
 
-> **Official academic and examination portal by [Vaibhav Priyadarshi](https://vaibhavgeometer.github.io/)**, featuring comprehensive resources for higher mathematics across three core pillars:
-> 1. **[Academic Portals — IIT JAM Mathematics (MA) & CUET-PG](https://vaibhavgeometer.github.io/academic/)**: Complete [IIT JAM Study Portal](https://vaibhavgeometer.github.io/JAM/) featuring 885 official PYQs (2005–2026), 5-tier difficulty taxonomy (Very Easy $\to$ Hardest), universal question bank search with semantic query aliasing, daily study tracking with streaks & topic mastery forecasting, zero-login 6-digit edge sync via Cloudflare KV worker and Google Drive / JSON backups, 58 mock test suites, 56 publication-quality LaTeX test PDFs, 14 formula cheat sheets, authentic CBT examination simulator with virtual scientific calculator, the definitive [22-Year Project Statistics & Analytics Report](academic/JAM/analytics/) (and [PDF Report](academic/JAM/assets/IIT_JAM_MA_Project_Statistics_and_Analytics_Report.pdf)), alongside official [CUET-PG Mathematics Archive](academic/CUET-PG/) question papers (2024–2026).
-> 2. **[UNPG BSc Math & Physics Semester Exams Portal (2024–2028 • Semester V Ongoing)](academic/semester-exams/)**: Official university semester examination study portal for UNPG Padrauna (affiliated with Deen Dayal Upadhyaya Gorakhpur University, NEP 2020), featuring 15 official examination papers (2023–2026), 750 high-resolution university MCQs across Mathematics and Physics (`MAT301F`, `MAT302F`, `MAT303F`, `PHY301F`, `PHY302F`), 16 complete YouTube video solution walkthroughs, official syllabi regulations, authentic CBT mock test simulator with interactive palette and instantaneous evaluation, custom PDF generator, and batch PDF generation scripts.
-> 3. **[UNPG BSc Mathematics Results Portal (2024–2028)](academic/unpg-results/)**: Official university examination records, instant roll/name finder, merit leaderboards, 42 course toppers, 4 semester master compilation PDFs, and consolidated individual student scorecards across Semesters I–IV for UNPG Padrauna (DDU Gorakhpur University).
+> **Personal portfolio and academic examination ecosystem by [Vaibhav Priyadarshi](https://vaibhavgeometer.github.io/)**, featuring resources across three core pillars:
+> 1. **[IIT JAM Mathematics (MA) & CUET-PG Portals](https://vaibhavgeometer.github.io/academic/)**: Complete [IIT JAM Study Portal](https://vaibhavgeometer.github.io/academic/JAM/) featuring 885 official PYQs (2005–2026), 5-tier difficulty taxonomy (`Very Easy` → `Hardest`), universal question bank search with semantic query aliasing, daily study tracking with streaks & topic mastery forecasting, zero-login cross-device edge sync via Cloudflare KV worker (`js/unified_sync.js`) + JSON backups, 58 in-syllabus/year mock test suites, 59 publication-quality Typst-compiled PDFs (including 3 Out-of-Syllabus archives), authentic CBT examination simulator with virtual scientific calculator, the definitive [22-Year Project Statistics & Analytics Report](academic/JAM/analytics/) (and [PDF Report](academic/JAM/assets/IIT_JAM_MA_Project_Statistics_and_Analytics_Report.pdf)), alongside the official [CUET-PG Mathematics Archive](academic/CUET-PG/) (2024–2026).
+> 2. **[UNPG BSc Math & Physics Semester V Portal (2024–2028)](academic/UNPG/)**: Unified university examination portal for UNPG Padrauna (affiliated with Deen Dayal Upadhyaya Gorakhpur University, NEP 2020), featuring 15 official examination papers (2023–2026), 750 university MCQs across Mathematics and Physics (`MAT301F`, `MAT302F`, `MAT303F`, `PHY301F`, `PHY302F`), 750-question PYQ tracker with 5-tier difficulty tags, study analytics, custom PDF builder, 16 YouTube video solution walkthroughs, official syllabus & practical resources (`5th-sem/`), live exam timetable countdowns, and authentic CBT mock test simulator.
+> 3. **[UNPG BSc Mathematics Results Portal (Semesters I–IV)](academic/UNPG/#results)**: Integrated university examination records inside the unified UNPG portal, featuring instant roll/name finder, merit leaderboards, 42 course toppers, 4 semester master compilation PDFs, and 70 consolidated individual student scorecards across Semesters I–IV.
 
 ---
 
@@ -30,272 +30,198 @@
 
 | Resource | Description | Direct Link |
 | :--- | :--- | :--- |
-| 🎓 **Academic Portals Hub** | Unified portal hub for IIT JAM Mathematics, CUET-PG archives &amp; UNPG BSc | [vaibhavgeometer.github.io/academic](https://vaibhavgeometer.github.io/academic/) |
-| 📚 **UNPG BSc Math Semester Exams** | Academic curriculum, official syllabi, PYQs &amp; MCQs (Semester V Ongoing) | [vaibhavgeometer.github.io/academic/semester-exams](academic/semester-exams/) |
-| 📑 **15 Official Semester Exam PDFs** | Complete publication-grade question paper PDFs with master answer keys | [View Manifest](academic/semester-exams/assets/pdfs/semester_exams_manifest.json) |
-| ▶️ **Semester Video Solutions** | 16 comprehensive YouTube walkthroughs solving all 750 MCQs | [Watch Solutions](academic/semester-exams/#videos) |
-| 💻 **Semester CBT Simulator** | University pattern mock test simulator with question screenshots &amp; scorecard | [Launch Semester CBT](academic/semester-exams/mock-test/test.html) |
-| 🚀 **JAM Live Portal** | Complete 22-year test selector, study tracker, resource hub &amp; dark/light theme | [vaibhavgeometer.github.io/JAM](https://vaibhavgeometer.github.io/JAM/) |
-| 🎯 **JAM PYQ Tracker & Search** | Universal question bank for all 885 PYQs with 5-tier difficulty tags &amp; study status | [Open PYQ Tracker](https://vaibhavgeometer.github.io/JAM/#tracker) |
-| 📈 **JAM Study Analytics & Streaks** | Daily question velocity, active study streaks, topic mastery &amp; exam completion forecast | [View Study Analytics](https://vaibhavgeometer.github.io/JAM/#stats) |
-| 📊 **22-Year JAM Analytics Report** | Comprehensive empirical study, domain weightage &amp; difficulty analysis across all 885 PYQs | [Open Analytics Dashboard](academic/JAM/analytics/) • [View PDF](academic/JAM/assets/IIT_JAM_MA_Project_Statistics_and_Analytics_Report.pdf) |
-| 💻 **JAM CBT Simulator** | Real exam interface with question palette, countdown timer &amp; scientific calculator | [Launch CBT Simulator](https://vaibhavgeometer.github.io/JAM/mock-test/test.html?topic=2026&mode=official) |
-| ⏳ **JAM 2027 Countdown** | Live ticking countdown timer to 14 February 2027 | [Open Countdown](https://vaibhavgeometer.github.io/JAM/countdown/) |
-| 🛠️ **Difficulty-Aware Test Generator** | Generate custom tests &amp; PDFs filtered by topic, question type, era, and difficulty | [Open Custom Generator](https://vaibhavgeometer.github.io/JAM/#custom-generator) |
-| 📥 **56 JAM Mock Test PDFs** | Complete pre-compiled publication-quality mock test PDFs &amp; master answer keys | [View Manifest](academic/JAM/assets/Mock%20Tests_PDF/mock_tests_manifest.json) |
-| 📑 **14 Formula Cheat Sheets** | High-yield revision sheets for all 9 syllabus subtopics | [Browse Cheat Sheets](#-14-high-yield-formula-cheat-sheets) |
-| 🏛 **22-Year PYQ Archive PDF** | Complete 2005–2026 original question paper archive | [View PDF](academic/JAM/assets/MA2005-2026_Original_PYQs.pdf) |
+| 🏠 **Portfolio Home** | Personal homepage, featured platforms, GitHub repos & art showcase | [vaibhavgeometer.github.io](https://vaibhavgeometer.github.io/) |
+| 🎓 **Academic Portals Hub** | Unified hub for UNPG BSc, IIT JAM Mathematics & CUET-PG archives | [vaibhavgeometer.github.io/academic](https://vaibhavgeometer.github.io/academic/) |
+| 📚 **UNPG BSc Math Portal** | Unified Semester V exams, PYQ tracker (750 Qs), timetable & CBT | [academic/UNPG/](academic/UNPG/) |
+| 📑 **15 Official Semester Exam PDFs** | Complete pre-compiled semester question paper PDFs with answer keys | [View Manifest](academic/UNPG/assets/pdfs/semester_exams_manifest.json) |
+| ▶️ **Semester Video Solutions** | 16 YouTube walkthroughs solving all 750 Semester V MCQs | [Watch Solutions](academic/UNPG/#videos) |
+| 💻 **Semester CBT Simulator** | University pattern mock test simulator with screenshots & scorecard | [Launch Semester CBT](academic/UNPG/mock-test/test.html) |
+| 🏛️ **UNPG Results Portal** | Cohort marks, CGPA/SGPA leaderboards & student PDFs (Batch 2024–2028) | [Explore Results](academic/UNPG/#results) |
+| 🚀 **JAM Live Portal** | 22-year test selector, PYQ tracker, custom generator & study hub | [vaibhavgeometer.github.io/academic/JAM](https://vaibhavgeometer.github.io/academic/JAM/) |
+| 🎯 **JAM PYQ Tracker & Search** | Universal question bank for all 885 PYQs with 5-tier difficulty tags | [Open PYQ Tracker](https://vaibhavgeometer.github.io/academic/JAM/#pyq-tracker) |
+| 📈 **JAM Study Analytics & Streaks** | Daily velocity, study streaks, topic mastery & completion forecast | [Open JAM Portal](https://vaibhavgeometer.github.io/academic/JAM/) |
+| 📊 **22-Year JAM Analytics Report** | Comprehensive empirical study across all 885 PYQs & 2,000 marks | [Open Analytics Dashboard](academic/JAM/analytics/) • [View PDF](academic/JAM/assets/IIT_JAM_MA_Project_Statistics_and_Analytics_Report.pdf) |
+| 💻 **JAM CBT Simulator** | Real exam interface with question palette, timer & scientific calculator | [Launch CBT Simulator](https://vaibhavgeometer.github.io/academic/JAM/mock-test/test.html?topic=2026&mode=official) |
+| ⏳ **JAM 2027 Countdown** | Live ticking countdown timer to 14 February 2027 (09:30 AM IST) | [Open Countdown](https://vaibhavgeometer.github.io/academic/JAM/countdown/) |
+| 🛠️ **Difficulty-Aware Test Generator** | Custom tests & browser-compiled PDFs filtered by topic, type, era & difficulty | [Open Custom Generator](https://vaibhavgeometer.github.io/academic/JAM/#custom-generator) |
+| 📥 **59 JAM Mock Test PDFs** | Pre-compiled Typst-formatted mock test PDFs & master answer keys | [View Manifest](academic/JAM/assets/Mock%20Tests_PDF/mock_tests_manifest.json) |
+| 📜 **Official IIT JAM Syllabus** | Official IIT JAM Mathematics (MA) syllabus PDF | [View Syllabus](academic/JAM/assets/Syllabus.pdf) |
+| 🏛 **22-Year PYQ Archive PDF** | Complete 2005–2026 original question paper archive (31.2 MB) | [View PDF](academic/JAM/assets/MA2005-2026_Original_PYQs.pdf) |
 | 🎓 **CUET-PG Mathematics Archive** | Official master question papers for CUET-PG Mathematics (2024–2026) | [Explore CUET-PG](academic/CUET-PG/) |
-| 🏛️ **UNPG Results Portal** | Semester marks &amp; results lookup for UNPG BSc Mathematics (Batch 2024–2028) | [Explore Results](academic/unpg-results/) |
-| 🎨 **Art Gallery** | Original digital illustrations, geometric partitions &amp; cosmic artwork | [Explore Art Gallery](art/) • [vaibhavgeometer.github.io/art](https://vaibhavgeometer.github.io/art/) |
-| ✉️ **Contact & Connect** | Direct email and social profiles | [Contact](contact/) • [Linktree](https://linktr.ee/vaibhavgeometer) • [vaibhav27182@gmail.com](mailto:vaibhav27182@gmail.com) |
+| 🎨 **Art Gallery** | 4 original digital illustrations, geometric partitions & cosmic artwork | [Explore Art Gallery](art/) • [vaibhavgeometer.github.io/art](https://vaibhavgeometer.github.io/art/) |
+| ✉️ **Contact & Connect** | Direct email, one-click copy, Linktree & GitHub profile | [Contact](contact/) • [Linktree](https://linktr.ee/vaibhavgeometer) • [vaibhav27182@gmail.com](mailto:vaibhav27182@gmail.com) |
 
 ---
 
 ## 🌟 Key Features
 
-### 🏛 IIT JAM Mathematics Ecosystem
+### 🏛 IIT JAM Mathematics Ecosystem (`academic/JAM/`)
 
 #### 1. 22-Year Official Mock Test Series (2005–2026 • 885 Official PYQs)
 - **Complete Historical Coverage**: Full archive of official IIT JAM Mathematics examination papers from 2005 through 2026.
 - **Two Distinct Exam Eras**:
-  - **Modern & CBT Era (2015–2026)**: 60 questions per paper with authentic Section A (MCQ 1M & 2M), Section B (MSQ 2M), and Section C (NAT 1M & 2M) totalling 100 Marks (180 min).
-  - **Classic Era (2005–2014)**: Objective papers (15 to 35 questions per year) reflecting the foundational era of IIT JAM.
-- **Verified Master Answer Keys**: All questions are mapped to official IIT final answer keys and official numerical range acceptances.
-- **High-Resolution Question Paper Screenshots**: Built-in modal to inspect original cropped paper screenshots (`assets/PYQs_Screenshots/`).
+  - **CBT Era (2015–2026)**: 60 questions per paper with Section A (MCQ 1M & 2M), Section B (MSQ 2M), and Section C (NAT 1M & 2M) totalling 100 Marks (180 min).
+  - **Classic Era (2005–2014)**: Objective papers (10 to 35 questions per year) reflecting the foundational era of IIT JAM.
+- **Verified Master Answer Keys**: Mapped to official IIT final answer keys (`academic/JAM/assets/PYQs_Answer Keys/`).
+- **High-Resolution Question Paper Screenshots**: Built-in modal to inspect original cropped paper screenshots (`academic/JAM/assets/PYQs_Screenshots/`).
 
 #### 2. Universal PYQ Tracker & Question Bank Engine (`pyq_tracker.js`)
 - **Interactive Multi-Level Filtering**:
-  - Filter across all 885 questions by Year (2005–2026), Topic / Subtopic (9 topics), Question Type (MCQ, MSQ, NAT), Difficulty (Very Easy $\to$ Hardest), and Study Status.
+  - Filter across all 885 questions by Year / Era (2005–2026), Subject Topic, Subtopic (9 in-syllabus + Out of Syllabus), Status (`Solved` / `Unsolved`), Relevance (`Necessary` / `Unnecessary`), and 5-tier Difficulty.
 - **Universal Semantic Search with Aliases**:
-  - Search by question identifier (`2024 Q15`, `2013 7`), mathematical terminology (`differential equation`, `eigenvalue`, `abelian group`, `power series`, `riemann integration`), or question text keywords.
-- **Question Card State Management**:
-  - One-click status toggles: 🟢 **Solved / Correct**, 🔴 **Incorrect / Review Needed**, ⚪ **Unattempted**, and ⭐ **Bookmarked / Starred**.
-  - **Custom Notes Modal**: Add persistent mathematical notes, personal tips, and alternate solution derivations to any question card.
+  - Search by question identifier (`2013, Q17`, `2005, 7`, `7 2005`), mathematical terminology (`differential equation`, `eigenvalue`, `abelian group`, `matrices`, `integral calculus`), or question ID.
+- **Question Card State Management & Bulk Actions**:
+  - Toggle questions as Solved / Unsolved, mark Out-of-Syllabus questions as Unnecessary (87 Qs) in one click, rate personal difficulty, and bulk-mark filtered results.
 - **Local & Cloud Persistence**:
-  - Real-time auto-saving to browser `localStorage` with full backup and restore capability.
+  - Real-time auto-saving to browser `localStorage` with JSON backup export/import and unified cloud sync.
 
 #### 3. 5-Tier Question Difficulty Engine (`pyq_difficulty.js`)
 - **Standard 5-Level Taxonomy**:
-  - 🟢 **Very Easy**: Foundational definitions and direct substitution questions.
-  - 🔵 **Easy**: Straightforward single-concept computational questions.
-  - 🟡 **Medium**: Standard multi-step exam problems requiring methodical technique.
-  - 🟠 **Hard**: Advanced multi-concept synthesis problems with subtle traps.
-  - 🟣 **Hardest**: High-discrimination, rank-defining benchmark problems.
-- **Exam-Pattern Baseline Inference**: Automatically assigns an objective baseline difficulty based on examination structure (e.g. 1M MCQ vs 2M MCQ vs MSQ vs 1M/2M NAT) when custom user ratings are unset.
-- **Custom Difficulty Overrides**: Students can adjust difficulty ratings on any question card to reflect their personal learning curve.
-- **Live Difficulty Tagging in CBT**: Real-time difficulty indicator chips rendered inside the CBT exam simulator and on final scorecards.
+  - 🟢 **Very Easy**, 🔵 **Easy**, 🟡 **Medium**, 🟠 **Hard**, 🟣 **Hardest**.
+- **Exam-Pattern Baseline Inference**: Automatically assigns an objective baseline difficulty based on examination structure (e.g., 1M/2M MCQ, MSQ, 1M/2M NAT) when custom user tags are unset.
+- **Custom Difficulty Overrides**: Adjust difficulty tags directly on tracker cards or inside the CBT exam simulator.
 
 #### 4. Daily Solving Analytics, Streaks & Topic Mastery (`stats.js`)
-- **Daily Goal & Streak Tracking**:
-  - Tracks today's questions solved, active daily study streaks, and all-time highest streaks.
-- **Solving Velocity Metrics**:
-  - Analyzes weekly and monthly solving paces with visual velocity indicators.
-- **Subject Topic Mastery Radar & Bars**:
-  - Granular mastery percentages computed across all 9 syllabus subtopics, breaking down accuracy rates for Real Analysis, Multivariable Calculus, ODE, Linear Algebra, and Group Theory.
-- **Completion Forecasting**:
-  - Projects syllabus completion dates and recommended daily quotas based on the target exam date (14 February 2027).
+- **Daily Goal & Streak Tracking**: Tracks questions solved today, active daily study streaks, and all-time best streaks.
+- **Solving Velocity & Topic Mastery**: Weekly/monthly solving pace and accuracy/completion across all 9 syllabus subtopics.
+- **Completion Forecasting**: Projects syllabus completion based on the target exam date (`14 February 2027`).
 
-#### 5. Cloud Sync & Multi-Device Backup (`cloud_sync.js` & `cloudflare-worker/`)
-- **Instant 6-Digit Edge Sync**: Zero-login, real-time cloud synchronization powered by an edge Cloudflare Worker with KV storage (`academic/JAM/cloudflare-worker/`). Share and restore study progress between desktop, tablet, and mobile instantly with a 6-digit sync key.
-- **Google Drive & Cloud Integration**: Seamless cloud synchronization of study progress, question statuses, test history, bookmarks, and custom notes.
-- **JSON Import / Export**: One-click export of complete study state to JSON files for offline backups or transferring between devices.
+#### 5. Unified Zero-Login Cloud Sync (`js/unified_sync.js` & `academic/JAM/cloudflare-worker/`)
+- **Site-Wide All-in-One Pass**: Syncs IIT JAM PYQs, JAM mock scores, UNPG Semester V tracker progress, UNPG mock scores, and theme preferences across devices via a zero-password `VP-XXXX-XXXX` pass (plus backwards-compatible migration for legacy `JAM-*` and `SEM-*` codes).
+- **Hardened Edge Worker**: Cloudflare Worker with KV storage (`worker.js`), SHA-256 write-token verification (`CODE.TOKEN`), optimistic concurrency (`If-Match` / `409 Conflict`), CORS origin allowlist, rate limiting, `BroadcastChannel` cross-tab updates, QR magic links, and local offline fallback.
+- **JSON Import / Export**: Export and restore complete tracker state locally as JSON files anytime.
 
 #### 6. Difficulty-Aware Custom Test & PDF Generator (`custom_pdf_generator.js`)
-- **Granular Customization**: Filter custom mock tests by syllabus subtopic, question count (1–100), question format (MCQ, MSQ, NAT), chronological era, and **difficulty tier** (e.g., generate an "All-Hard Linear Algebra" diagnostic test).
+- **Granular Customization**: Filter custom mock tests by syllabus subtopic (including optional Out-of-Syllabus topics), question count (1–100), question format (MCQ, MSQ, NAT), chronological era, solved status, and difficulty tier.
 - **Dual Output Modes**:
-  - **In-Browser LaTeX PDF Compilation**: Instant generation of publication-quality PDFs complete with cover pages, question screenshot cards, and master answer keys.
-  - **Direct CBT Simulator Launch**: Test custom generated question sets in the real exam environment.
+  - **In-Browser PDF Compilation (`jsPDF`)**: Instant compilation of formatted PDFs complete with cover page, cropped question cards, and master answer key.
+  - **Direct CBT Simulator Launch**: Practice custom-generated sets directly inside `mock-test/test.html`.
 
-#### 7. Authentic CBT Exam Simulator (`mock-test/test.html`)
-- **Dual Examination Modes**:
-  - **⚡ Official Exam Mode**: Strict countdown timer with visual urgency alerts (Green $\to$ Orange $\to$ Pulsing Red), Section navigation, and submission modal.
-  - **📖 Practice Mode**: Untimed exploration mode for self-paced learning and revision.
-- **Interactive Question Palette**:
-  - 🟢 **Answered**: Saved responses evaluated for marks.
-  - 🔴 **Not Answered**: Visited questions left unanswered.
-  - ⚪ **Not Visited**: Unseen questions.
-  - 🟣 **Marked for Review**: Flagged questions to revisit before submission.
-  - 🟣🟢 **Answered & Marked for Review**: Evaluated during final submission.
-- **Virtual Scientific Calculator**:
-  - Floating, draggable scientific calculator matching CBT interfaces: trigonometry, hyperbolic functions, logarithms ($\ln, \log_{10}$), powers, roots, factorials, memory registers ($MC, MR, M+, M-$), and constants ($\pi, e$).
-- **Instant Analytics & Scorecard**:
-  - Real-time score computation with positive and negative marking breakdown.
-  - Percentage accuracy, difficulty-wise breakdown (Easy vs Medium vs Hard), total time spent, and performance evaluation badges.
-  - Interactive filterable question review (All, Correct, Incorrect, Unattempted) with official answer keys.
+#### 7. Authentic CBT Exam Simulator (`academic/JAM/mock-test/test.html`)
+- **Dual Modes**: Timed **Official CBT Mode** (countdown with urgency alerts) and untimed **Practice Mode**.
+- **Interactive Question Palette**: `Answered`, `Not Answered`, `Not Visited`, `Marked for Review`, and `Answered & Marked for Review`, plus type filters (`ALL`, `MCQ`, `MSQ`, `NAT`) and keyboard shortcuts (`ArrowLeft`/`ArrowRight`/`Enter`, `A–D`/`1–4`, `M`/`R`, `X`/`Delete`, `Esc`).
+- **Virtual Scientific Calculator (`js/calculator.js`)**: Safe shunting-yard expression evaluator with trigonometry, inverse/hyperbolic functions, $\ln/\log_{10}$, powers, roots, factorials, memory registers (`MC`, `MR`, `MS`, `M+`, `M-`), and $\pi, e$.
+- **Instant Scorecard (`results.js`)**: Positive/negative marking breakdown, accuracy, difficulty distribution, and filterable question review.
 
-#### 8. 56 Pre-Compiled Publication-Quality Mock Test PDFs
-- **Comprehensive Offline Test Archive**: 56 complete publication-quality LaTeX-formatted PDFs stored in `assets/Mock Tests_PDF/` and cataloged in `mock_tests_manifest.json`.
-- **Each Mock Test PDF Includes**:
-  1. **Cover & Structure Page**: Detailed examination statistics, pattern summary, time limits, and official exam instructions.
-  2. **Question Cards**: High-resolution cropped question screenshots with metadata headers (Question Number, Section, Type, Marks, Penalties, Difficulty).
-  3. **Official Master Answer Key Table**: Complete answer key and scoring evaluation rubrics on final page(s).
+#### 8. 59 Pre-Compiled Publication-Quality Mock Test PDFs
+- **Complete Offline Test Archive**: 59 Typst-compiled PDFs stored in `academic/JAM/assets/Mock Tests_PDF/` and cataloged in `mock_tests_manifest.json`:
+  - **22 Full-Length Year PDFs** (`2005–2026`)
+  - **27 Era-Based Subtopic PDFs** (`2022–2026`: 9, `2015–2021`: 8 in-syllabus + 1 OOS, `2005–2014`: 8 in-syllabus + 1 OOS)
+  - **10 Full-Archive PDFs** (9 in-syllabus subtopic archives + 1 Out-of-Syllabus archive)
+- **Out-of-Syllabus Isolation**: 87 legacy questions removed from the modern syllabus (Vector Calculus, Topology, Rings & Fields, LPP, Numerical Analysis, etc.) are cleanly isolated into dedicated legacy PDFs (`Archive_2005-2026_Topic_Out_of_Syllabus_Problems.pdf`) and toggled out of active prep with one click.
 
-#### 9. 27 Era-Based Subtopic Mock Tests (3 Eras × 9 Subtopics)
-- **Chronological Era Practice**:
-  - **Recent CBT Era (2022–2026 • 9 Tests)**: 300 modern pattern questions.
-  - **CBT Era (2015–2021 • 9 Tests)**: 420 standard CBT questions.
-  - **Classic Era (2005–2014 • 9 Tests)**: 165 classic objective questions.
+#### 9. 22-Year Project Statistics & Analytics Report (`academic/JAM/analytics/`)
+- **Empirical Study Across 22 Years**: Analyzes all **885 official questions** and **2,000 marks** from 2005 through 2026.
+- **Subject Domain Distribution** (by question share & total marks):
+  - **Real Analysis**: **32.3%** of all questions (286 questions, 621 marks).
+  - **Multivariable Calculus & ODE**: **29.0%** of all questions (257 questions, 543 marks).
+  - **Linear Algebra & Algebra**: **28.8%** of all questions (255 questions, 559 marks).
+  - **Classical Out-of-Syllabus Topics**: **9.8%** of all questions (87 questions, 277 marks).
+- **Cognitive Difficulty Distribution**: 🟢 Very Easy: `60` (`6.8%`), 🔵 Easy: `130` (`14.7%`), 🟡 Medium: `215` (`24.3%`), 🟠 Hard: `304` (`34.4%`), 🟣 Hardest: `176` (`19.9%`).
+- **Interactive Web Dashboard & 10-Page Publication PDF**: Available at [academic/JAM/analytics/](academic/JAM/analytics/) and [IIT_JAM_MA_Project_Statistics_and_Analytics_Report.pdf](academic/JAM/assets/IIT_JAM_MA_Project_Statistics_and_Analytics_Report.pdf).
 
-#### 10. 9 Comprehensive Full-Archive Subtopic Mock Tests (2005–2026 • 798 PYQs)
-- Master tests aggregating all 22 years of questions for each of the 9 core syllabus subtopics.
-- **Out-of-Syllabus Isolation**: 87 obsolete questions from topics removed prior to 2022 (e.g., Vector Calculus [Green's/Stokes'/Divergence theorems, surface integrals], Metric Spaces / Point Set Topology, Rings & Fields, Linear Programming, and Numerical Analysis) have been cleanly isolated into dedicated legacy archives (`Archive_2005-2026_Topic_Out_of_Syllabus_Problems.pdf`) to avoid distractive preparation for modern exams.
-
-#### 11. 14 High-Yield Formula Cheat Sheets
-- High-yield, concise vector PDF revision cheat sheets covering Sequences, Series, Single & Multivariable Calculus, Integral Calculus, ODE, Linear Algebra, and Group Theory.
-
-#### 12. 22-Year Project Statistics & Analytics Report (`academic/JAM/analytics/`)
-- **Empirical Study Across 22 Years**: Comprehensive research analytics report analyzing all 885 official questions and 2,000 marks from 2005 through 2026.
-- **Subject Domain Weightage Distribution**:
-  - **Real Analysis**: 34.6% of total historical marks (286 questions, 621 marks).
-  - **Linear Algebra & Modern Algebra**: 28.8% of total historical marks (255 questions, 559 marks).
-  - **Multivariable Calculus & Differential Equations**: 26.8% of total historical marks (257 questions, 542 marks).
-  - **Classical Out-of-Syllabus / Legacy Topics**: 9.8% of total historical marks (87 questions, 278 marks, isolated).
-- **Cognitive Difficulty Distribution**: Full 5-tier taxonomy breakdown showing distribution across Very Easy (12.2%), Easy (34.0%), Medium (34.2%), Hard (15.5%), and Hardest (4.1%).
-- **Interactive Web Dashboard & 10-Page Publication PDF**: Features an interactive analytics dashboard at [academic/JAM/analytics/](academic/JAM/analytics/) and a pre-compiled, publication-quality 10-page vector PDF report at [IIT_JAM_MA_Project_Statistics_and_Analytics_Report.pdf](academic/JAM/assets/IIT_JAM_MA_Project_Statistics_and_Analytics_Report.pdf).
-
-#### 13. CUET-PG Mathematics Examination Archive (2024–2026)
-- **Central Universities Entrance Test (CUET-PG)**: Full official master question papers for 2024, 2025, and 2026 available directly for download and reference in `academic/CUET-PG/`.
+#### 10. CUET-PG Mathematics Examination Archive (`academic/CUET-PG/`)
+- Official master question papers (`SCQP19`) for **2024**, **2025**, and **2026** available for viewing and download.
 
 ---
 
-### 📚 UNPG BSc Math & Physics Semester Exams Portal (Semester V Ongoing)
+### 📚 UNPG BSc Math & Physics Semester V & Results Portal (`academic/UNPG/`)
 
-Located at [`academic/semester-exams/`](academic/semester-exams/), this dedicated study and examination portal serves the Bachelor of Science (Mathematics & Physics Group) 4-Year Undergraduate Program cohort at UNPG Padrauna (affiliated with Deen Dayal Upadhyaya Gorakhpur University, NEP 2020 CBCS Pattern):
+Located at [`academic/UNPG/`](academic/UNPG/) (with legacy redirects from [`academic/semester-exams/`](academic/semester-exams/) and [`academic/unpg-results/`](academic/unpg-results/)), this unified portal serves the Bachelor of Science (Mathematics & Physics Group) 4-Year Undergraduate Program (2024–2028) at UNPG Padrauna (affiliated with Deen Dayal Upadhyaya Gorakhpur University, NEP 2020 CBCS Pattern):
 
 #### 1. 15 Official Examination Papers (2023–2026 • 750 MCQs)
-- **Comprehensive Historical Archival**: Full archive of official end-semester examinations across three consecutive academic sessions (2023–24, 2024–25, and 2025–26) covering all five major theory courses.
-- **750 University Examination MCQs**: Every question paper contains exactly 50 multiple choice questions (1.5 marks each, 75 marks total, 90 minutes duration) with complete questions and all four options clearly visible.
-- **Departmental Breadth**:
-  - **Mathematics Core (10 Credits)**: `MAT 301F` (Ring Theory & Linear Algebra), `MAT 302F` (Tensor Analysis), and `MAT 303F` (Differential Geometry).
-  - **Physics Core & Practical (14 Credits)**: `PHY 301F` (Classical & Statistical Mechanics), `PHY 302F` (Quantum Mechanics & Spectroscopy), and `PHY 303F` (Physics Laboratory).
+- **Three Consecutive Academic Sessions**: `2023–24`, `2024–25`, and `2025–26` across all five major theory courses (50 MCQs per paper, +1.5 marks each, 75 marks total, 90 minutes, 0 negative marking).
+- **Semester V Curriculum (20 Credits Total)**:
+  - **Mathematics Core (10 Credits)**: `MAT 301F` (Ring Theory & Linear Algebra · 4 Cr), `MAT 302F` (Tensor Analysis · 3 Cr), `MAT 303F` (Differential Geometry · 3 Cr).
+  - **Physics Core & Lab (10 Credits)**: `PHY 301F` (Classical & Statistical Mechanics · 4 Cr), `PHY 302F` (Quantum Mechanics & Spectroscopy · 4 Cr), `PHY 303F` (Physics Laboratory · 2 Cr).
 
-#### 2. 16 Complete YouTube Video Solutions
-- **Comprehensive Step-by-Step Walkthroughs**: Direct portal integration with 16 high-definition YouTube video solutions solving all 750 university questions with complete mathematical derivations, tensor index simplifications, quantum operators, and theoretical proofs.
-- **One-Click Video Access**: Each paper card and the dedicated "Video Solutions" tab provide instant links to corresponding YouTube lectures.
+#### 2. 750-Question PYQ Tracker, Study Stats & Custom PDF Builder
+- **PYQ Tracker (`academic/UNPG/js/pyq_tracker.js`)**: Search across all 750 university MCQs by ID, course+question number, or keyword (`Christoffel`, `Lagrangian`, `Zeeman`), filter by session/subject/course/difficulty/status, and sync via `js/unified_sync.js`.
+- **5th Sem Exam Time Table & Live Countdowns**: Tracks confirmed exam dates and live `Days / Hrs / Min / Sec` countdowns.
+- **16 YouTube Video Solutions**: Full paper video walkthroughs linked inside the portal and course cards (`academic/UNPG/#videos`).
+- **Semester CBT Simulator (`academic/UNPG/mock-test/test.html`) & Custom PDF Compiler**: Run full papers or custom mixed tests in official 90-minute CBT mode (`+1.5` / `0` penalty) or generate A4 practice PDFs with master keys.
+- **Syllabus & Practical Materials (`academic/UNPG/5th-sem/`)**: Official NEP 2020 syllabus (`5th Sem Syllabus.pdf`), `PHY303F` practical copy & notice, `PHY301F`/`PHY302F` PYQs, and UPH MCQ banks (`MAT301F`, `MAT303F`).
 
-#### 3. 15 Publication-Grade Official Exam PDFs (`assets/pdfs/`)
-- **Master Pre-Compiled PDF Collection**: 15 high-resolution PDFs compiled with clean typography, header banners, question cards, and full 5-column answer key matrices, cataloged in `semester_exams_manifest.json`.
-- **Dual Viewing Options**: Download PDFs directly for offline preparation or view them instantly in the browser.
-
-#### 4. Authentic Semester CBT Exam Simulator (`mock-test/test.html`)
-- **Authentic Examination Interface**: Real exam simulation with question palette, live countdown timer, and virtual scientific calculator.
-- **Tailored University Scoring**: Evaluates tests strictly according to university semester exam rules: **+1.5 Marks per correct answer** with **0 Negative Marking**.
-- **Instant Result Scorecard**: Displays detailed accuracy breakdown, time spent, question status review, and official answer keys.
-
-#### 5. Academic Syllabus & Study Resources Repository (`5th-sem/`)
-- **Official NEP 2020 Syllabus**: Full curriculum regulations and course outlines (`5th-sem/5th Sem Syllabus.pdf`).
-- **Supplementary Materials & PYQs**: Practical copies (`PHY 303F Practical Copy.pdf`), `PHY301F` / `PHY302F` PYQs, and UPH supplementary MCQ repositories for `MAT301F` and `MAT303F`.
-
----
-
-### 🏛 UNPG BSc Mathematics (2024–2028) Results & Records Portal
-
-Located at [`academic/unpg-results/`](academic/unpg-results/), this dedicated portal serves the Bachelor of Science (Mathematics Group) NEP 2020 4-Year Undergraduate Program cohort at UNPG Padrauna (affiliated with Deen Dayal Upadhyaya Gorakhpur University):
-
-- **Comprehensive Cohort Records**: Complete database covering all 70 enrolled students across Semesters I, II, III, and IV.
-- **Instant Student Result Finder**: Instant live search by student full name, roll number, or 3-digit roll suffix.
-- **Merit Leaderboard & Subject Toppers**: Dynamic rankings for overall CGPA, semester SGPAs, and specific course toppers across 42 individual curriculum subjects.
-- **Consolidated Individual Student PDFs (`assets/students/`)**: One-click download of high-resolution, multi-semester consolidated scorecards for each student in the batch.
-- **Master University Compilation PDFs (`assets/semesters/`)**: Official tabular university compilation sheets for Semesters I through IV for archival and administrative verification.
+#### 3. UNPG BSc Mathematics Cohort Results (`academic/UNPG/#results`)
+- **Comprehensive Cohort Records**: Lazy-loaded database (`results_data.js`) covering all **70 enrolled students** across Semesters I–IV (`62` completed all 4 semesters).
+- **Instant Student Finder**: Search by student name, father's name, full roll number, or 3-digit roll suffix.
+- **Merit Leaderboards & Course Toppers**: Overall CGPA rankings, semester SGPA rankings, and toppers across **42 curriculum courses**.
+- **PDF Scorecards**: **70** individual consolidated 4-semester student PDFs (`academic/UNPG/assets/students/`) and **4** semester master compilation sheets (`academic/UNPG/assets/semesters/`).
 
 ---
 
 ## 📊 Complete Test Series & Examination Architecture
 
-### 1. IIT JAM Mathematics Architecture (58 Tests Total)
+### 1. IIT JAM Mathematics Architecture (58 Suites • 59 PDFs)
 
 ```text
-IIT JAM Test Suites (58)
-├── 🏛 22 Full-Length Year Mock Tests (2005–2026 • 885 PYQs)
-├── ⚡ 27 Era-Based Subtopic Tests (3 Eras × 9 Subtopics)
-└── 🎯 9 Comprehensive Full-Archive Subtopic Tests (2005–2026 • 798 In-Syllabus PYQs)
+IIT JAM Mock Ecosystem
+├── 🏛 22 Full-Length Year Mock Tests (2005–2026 • 885 PYQs)       → 22 PDFs
+├── ⚡ 27 Era-Based Subtopic Tests (3 Eras × 9 Subtopics)          → 25 In-Syllabus PDFs + 2 OOS Era PDFs
+└── 🎯 9 Comprehensive Full-Archive Subtopic Tests (2005–2026)     → 9 In-Syllabus PDFs + 1 OOS Archive PDF
 ```
 
 #### 22-Year Papers Overview (2005–2026)
 
-| Year | Era | Questions | Marks | Duration | Question Format | Mock PDF | Official Answer Key |
+| Year | Era | Questions | Simulator Marks | Simulator Duration | Question Format | Mock PDF | Official Answer Key |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2026** | Modern CBT | 60 | 100 | 180 min | MCQ (30) + MSQ (10) + NAT (20) | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2026_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2026_Key.pdf) |
-| **2025** | Modern CBT | 60 | 100 | 180 min | MCQ (30) + MSQ (10) + NAT (20) | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2025_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2025_Key.pdf) |
-| **2024** | Modern CBT | 60 | 100 | 180 min | MCQ (30) + MSQ (10) + NAT (20) | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2024_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2024_Key.pdf) |
-| **2023** | Modern CBT | 60 | 100 | 180 min | MCQ (30) + MSQ (10) + NAT (20) | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2023_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2023_Key.pdf) |
-| **2022** | Modern CBT | 60 | 100 | 180 min | MCQ (30) + MSQ (10) + NAT (20) | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2022_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2022_Key.pdf) |
-| **2021** | Early CBT | 60 | 100 | 180 min | MCQ (30) + MSQ (10) + NAT (20) | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2021_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2021_Key.pdf) |
-| **2020** | Early CBT | 60 | 100 | 180 min | MCQ (30) + MSQ (10) + NAT (20) | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2020_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2020_Key.pdf) |
-| **2019** | Early CBT | 60 | 100 | 180 min | MCQ (30) + MSQ (10) + NAT (20) | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2019_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2019_Key.pdf) |
-| **2018** | Early CBT | 60 | 100 | 180 min | MCQ (30) + MSQ (10) + NAT (20) | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2018_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2018_Key.pdf) |
-| **2017** | Early CBT | 60 | 100 | 180 min | MCQ (30) + MSQ (10) + NAT (20) | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2017_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2017_Key.pdf) |
-| **2016** | Early CBT | 60 | 100 | 180 min | MCQ (30) + MSQ (10) + NAT (20) | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2016_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2016_Key.pdf) |
-| **2015** | Early CBT | 60 | 100 | 180 min | MCQ (30) + MSQ (10) + NAT (20) | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2015_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2015_Key.pdf) |
-| **2014** | Classic | 35 | 100 | 180 min | Objective MCQ Paper | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2014_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2014_Key.pdf) |
-| **2013** | Classic | 10 | 100 | 180 min | Objective MCQ Paper | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2013_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2005-2013_Key.pdf) |
-| **2012** | Classic | 15 | 100 | 180 min | Objective MCQ Paper | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2012_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2005-2013_Key.pdf) |
-| **2011** | Classic | 15 | 100 | 180 min | Objective MCQ Paper | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2011_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2005-2013_Key.pdf) |
-| **2010** | Classic | 15 | 100 | 180 min | Objective MCQ Paper | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2010_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2005-2013_Key.pdf) |
-| **2009** | Classic | 15 | 100 | 180 min | Objective MCQ Paper | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2009_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2005-2013_Key.pdf) |
-| **2008** | Classic | 15 | 100 | 180 min | Objective MCQ Paper | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2008_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2005-2013_Key.pdf) |
-| **2007** | Classic | 15 | 100 | 180 min | Objective MCQ Paper | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2007_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2005-2013_Key.pdf) |
-| **2006** | Classic | 15 | 100 | 180 min | Objective MCQ Paper | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2006_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2005-2013_Key.pdf) |
-| **2005** | Classic | 15 | 100 | 180 min | Objective MCQ Paper | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2005_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2005-2013_Key.pdf) |
+| **2026** | CBT | 60 | 100 | 180 min | MCQ (30) + MSQ (10) + NAT (20) | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2026_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2026_Key.pdf) |
+| **2025** | CBT | 60 | 100 | 180 min | MCQ (30) + MSQ (10) + NAT (20) | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2025_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2025_Key.pdf) |
+| **2024** | CBT | 60 | 100 | 180 min | MCQ (30) + MSQ (10) + NAT (20) | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2024_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2024_Key.pdf) |
+| **2023** | CBT | 60 | 100 | 180 min | MCQ (30) + MSQ (10) + NAT (20) | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2023_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2023_Key.pdf) |
+| **2022** | CBT | 60 | 100 | 180 min | MCQ (30) + MSQ (10) + NAT (20) | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2022_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2022_Key.pdf) |
+| **2021** | CBT | 60 | 100 | 180 min | MCQ (30) + MSQ (10) + NAT (20) | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2021_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2021_Key.pdf) |
+| **2020** | CBT | 60 | 100 | 180 min | MCQ (30) + MSQ (10) + NAT (20) | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2020_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2020_Key.pdf) |
+| **2019** | CBT | 60 | 100 | 180 min | MCQ (30) + MSQ (10) + NAT (20) | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2019_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2019_Key.pdf) |
+| **2018** | CBT | 60 | 100 | 180 min | MCQ (30) + MSQ (10) + NAT (20) | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2018_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2018_Key.pdf) |
+| **2017** | CBT | 60 | 100 | 180 min | MCQ (30) + MSQ (10) + NAT (20) | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2017_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2017_Key.pdf) |
+| **2016** | CBT | 60 | 100 | 180 min | MCQ (30) + MSQ (10) + NAT (20) | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2016_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2016_Key.pdf) |
+| **2015** | CBT | 60 | 100 | 180 min | MCQ (30) + MSQ (10) + NAT (20) | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2015_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2015_Key.pdf) |
+| **2014** | Classic | 35 | 60 | 100 min | Objective MCQ + Fill-in-Blank | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2014_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2014_Key.pdf) |
+| **2013** | Classic | 10 | 20 | 40 min | Objective MCQ Paper | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2013_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2005-2013_Key.pdf) |
+| **2012** | Classic | 15 | 90 | 60 min | Objective MCQ Paper | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2012_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2005-2013_Key.pdf) |
+| **2011** | Classic | 15 | 90 | 60 min | Objective MCQ Paper | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2011_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2005-2013_Key.pdf) |
+| **2010** | Classic | 15 | 90 | 60 min | Objective MCQ Paper | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2010_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2005-2013_Key.pdf) |
+| **2009** | Classic | 15 | 90 | 60 min | Objective MCQ Paper | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2009_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2005-2013_Key.pdf) |
+| **2008** | Classic | 15 | 90 | 60 min | Objective MCQ Paper | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2008_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2005-2013_Key.pdf) |
+| **2007** | Classic | 15 | 90 | 60 min | Objective MCQ Paper | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2007_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2005-2013_Key.pdf) |
+| **2006** | Classic | 15 | 90 | 60 min | Objective MCQ Paper | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2006_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2005-2013_Key.pdf) |
+| **2005** | Classic | 15 | 90 | 60 min | Objective MCQ Paper | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/IIT_JAM_2005_Mock_Test.pdf) | [Key](academic/JAM/assets/PYQs_Answer%20Keys/MA2005-2013_Key.pdf) |
 
 ---
 
 ### 2. 9 Comprehensive Sub-Topic Modules Breakdown (2005–2026 Archive)
 
-| Code | Topic / Module Name | Questions | Total Marks | Duration | Subject Area | Mock PDF | Formula Cheat Sheet |
-| :---: | :--- | :---: | :---: | :---: | :--- | :---: | :---: |
-| **1.1** | `Sequences and Series of Real Numbers` | **131** | 292 | 393 min | Real Analysis | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/Archive_2005-2026_Topic_1.1_Sequences_and_Series_of_Real_Numbers.pdf) | [Cheat Sheet](academic/JAM/assets/cheat-sheets/Sequence_of_Real_Numbers_Cheat_Sheet.pdf) |
-| **1.2** | `Functions of One Real Variable` | **155** | 329 | 465 min | Real Analysis | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/Archive_2005-2026_Topic_1.2_Functions_of_One_Real_Variable.pdf) | [Cheat Sheet](academic/JAM/assets/cheat-sheets/Continuity_and_Differentiability_Cheat_Sheet.pdf) |
-| **2.1** | `Functions of Two or Three Real Variables` | **78** | 152 | 234 min | Multivariable Calculus & ODE | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/Archive_2005-2026_Topic_2.1_Functions_of_Two_or_Three_Real_Variables.pdf) | [Cheat Sheet](academic/JAM/assets/cheat-sheets/Functions_of_Several_Variables_Cheat_Sheet.pdf) |
-| **2.2** | `Integral Calculus` | **66** | 136 | 198 min | Multivariable Calculus & ODE | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/Archive_2005-2026_Topic_2.2_Integral_Calculus.pdf) | [Cheat Sheet](academic/JAM/assets/cheat-sheets/Integral_Calculus_Cheat_Sheet.pdf) |
-| **2.3** | `Differential Equations` | **113** | 255 | 339 min | Multivariable Calculus & ODE | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/Archive_2005-2026_Topic_2.3_Differential_Equations.pdf) | [Cheat Sheet](academic/JAM/assets/cheat-sheets/Differential_Equations_Cheat_Sheet.pdf) |
-| **3.1** | `Basic Algebra` | **3** | 6 | 15 min | Linear Algebra & Algebra | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/Archive_2005-2026_Topic_3.1_Basic_Algebra.pdf) | [Cheat Sheet](academic/JAM/assets/cheat-sheets/Basic_Algebra_Cheat_Sheet.pdf) |
-| **3.2** | `Matrices and Systems of Linear Equations` | **75** | 155 | 225 min | Linear Algebra & Algebra | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/Archive_2005-2026_Topic_3.2_Matrices_and_Systems_of_Linear_Equations.pdf) | [Cheat Sheet](academic/JAM/assets/cheat-sheets/Linear_Algebra_Master_Cheat_Sheet.pdf) |
-| **3.3** | `Finite Dimensional Vector Spaces` | **76** | 184 | 228 min | Linear Algebra & Algebra | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/Archive_2005-2026_Topic_3.3_Finite_Dimensional_Vector_Spaces.pdf) | [Cheat Sheet](academic/JAM/assets/cheat-sheets/Linear_Algebra_Vector_Spaces_Cheat_Sheet.pdf) |
-| **3.4** | `Groups` | **101** | 214 | 303 min | Linear Algebra & Algebra | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/Archive_2005-2026_Topic_3.4_Groups.pdf) | [Cheat Sheet](academic/JAM/assets/cheat-sheets/Group_Theory_Master_Cheat_Sheet.pdf) |
-| | **Total In-Syllabus Questions** | **798** | **1,723** | — | **All 3 Core Syllabus Sections** | | |
-| — | *Out-of-Syllabus (Isolated for Modern Exam Prep)* | *87* | — | — | *Vector Calculus, Topology, Rings, LPP, etc.* | — | — |
-| **TOTAL** | **22-Year Historical Archive (2005–2026)** | **885** | — | — | **22 Question Papers** | | |
+| Code | Topic / Module Name | Questions | Total Marks | Duration | Subject Area | Mock PDF |
+| :---: | :--- | :---: | :---: | :---: | :--- | :---: |
+| **1.1** | `Sequences and Series of Real Numbers` | **131** | 292 | 393 min | Real Analysis | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/Archive_2005-2026_Topic_1.1_Sequences_and_Series_of_Real_Numbers.pdf) |
+| **1.2** | `Functions of One Real Variable` | **155** | 329 | 465 min | Real Analysis | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/Archive_2005-2026_Topic_1.2_Functions_of_One_Real_Variable.pdf) |
+| **2.1** | `Functions of Two or Three Real Variables` | **78** | 152 | 234 min | Multivariable Calculus & ODE | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/Archive_2005-2026_Topic_2.1_Functions_of_Two_or_Three_Real_Variables.pdf) |
+| **2.2** | `Integral Calculus` | **66** | 136 | 198 min | Multivariable Calculus & ODE | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/Archive_2005-2026_Topic_2.2_Integral_Calculus.pdf) |
+| **2.3** | `Differential Equations` | **113** | 255 | 339 min | Multivariable Calculus & ODE | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/Archive_2005-2026_Topic_2.3_Differential_Equations.pdf) |
+| **3.1** | `Basic Algebra` | **3** | 6 | 15 min | Linear Algebra & Algebra | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/Archive_2005-2026_Topic_3.1_Basic_Algebra.pdf) |
+| **3.2** | `Matrices and Systems of Linear Equations` | **75** | 155 | 225 min | Linear Algebra & Algebra | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/Archive_2005-2026_Topic_3.2_Matrices_and_Systems_of_Linear_Equations.pdf) |
+| **3.3** | `Finite Dimensional Vector Spaces` | **76** | 184 | 228 min | Linear Algebra & Algebra | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/Archive_2005-2026_Topic_3.3_Finite_Dimensional_Vector_Spaces.pdf) |
+| **3.4** | `Groups` | **101** | 214 | 303 min | Linear Algebra & Algebra | [Mock PDF](academic/JAM/assets/Mock%20Tests_PDF/Archive_2005-2026_Topic_3.4_Groups.pdf) |
+| | **Total In-Syllabus Questions** | **798** | **1,723** | — | **All 3 Core Syllabus Sections** | |
+| — | *Out-of-Syllabus (Isolated for Modern Prep)* | *87* | *277* | — | *Vector Calculus, Topology, Rings, LPP, etc.* | [Archive PDF](academic/JAM/assets/Mock%20Tests_PDF/Archive_2005-2026_Topic_Out_of_Syllabus_Problems.pdf) |
+| **TOTAL** | **22-Year Historical Archive (2005–2026)** | **885** | **2,000** | — | **22 Question Papers** | |
 
 ---
 
 ### 3. UNPG BSc Semester V Examination Papers (15 Official Papers • 750 MCQs)
 
-All 15 official semester examination papers are cataloged in [`academic/semester-exams/assets/pdfs/semester_exams_manifest.json`](academic/semester-exams/assets/pdfs/semester_exams_manifest.json) and available in publication-grade PDF format:
+All 15 official semester examination papers are cataloged in [`academic/UNPG/assets/pdfs/semester_exams_manifest.json`](academic/UNPG/assets/pdfs/semester_exams_manifest.json) and available in publication-grade PDF format:
 
 | Course Code | Course Title | Department | Credits | Academic Sessions | MCQs | Marks | Official Pre-Compiled Exam PDFs |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **MAT 301F** | `Ring Theory & Linear Algebra` | Mathematics | 4 | 2023–24, 2024–25, 2025–26 | 150 | 225 | [2023-24 PDF](academic/semester-exams/assets/pdfs/MAT301F_2023-24_Official_Exam_Paper.pdf) • [2024-25 PDF](academic/semester-exams/assets/pdfs/MAT301F_2024-25_Official_Exam_Paper.pdf) • [2025-26 PDF](academic/semester-exams/assets/pdfs/MAT301F_2025-26_Official_Exam_Paper.pdf) |
-| **MAT 302F** | `Tensor Analysis` | Mathematics | 3 | 2023–24, 2024–25, 2025–26 | 150 | 225 | [2023-24 PDF](academic/semester-exams/assets/pdfs/MAT302F_2023-24_Official_Exam_Paper.pdf) • [2024-25 PDF](academic/semester-exams/assets/pdfs/MAT302F_2024-25_Official_Exam_Paper.pdf) • [2025-26 PDF](academic/semester-exams/assets/pdfs/MAT302F_2025-26_Official_Exam_Paper.pdf) |
-| **MAT 303F** | `Differential Geometry` | Mathematics | 3 | 2023–24, 2024–25, 2025–26 | 150 | 225 | [2023-24 PDF](academic/semester-exams/assets/pdfs/MAT303F_2023-24_Official_Exam_Paper.pdf) • [2024-25 PDF](academic/semester-exams/assets/pdfs/MAT303F_2024-25_Official_Exam_Paper.pdf) • [2025-26 PDF](academic/semester-exams/assets/pdfs/MAT303F_2025-26_Official_Exam_Paper.pdf) |
-| **PHY 301F** | `Classical & Statistical Mechanics` | Physics | 4 | 2023–24, 2024–25, 2025–26 | 150 | 225 | [2023-24 PDF](academic/semester-exams/assets/pdfs/PHY301F_2023-24_Official_Exam_Paper.pdf) • [2024-25 PDF](academic/semester-exams/assets/pdfs/PHY301F_2024-25_Official_Exam_Paper.pdf) • [2025-26 PDF](academic/semester-exams/assets/pdfs/PHY301F_2025-26_Official_Exam_Paper.pdf) |
-| **PHY 302F** | `Quantum Mechanics & Spectroscopy` | Physics | 4 | 2023–24, 2024–25, 2025–26 | 150 | 225 | [2023-24 PDF](academic/semester-exams/assets/pdfs/PHY302F_2023-24_Official_Exam_Paper.pdf) • [2024-25 PDF](academic/semester-exams/assets/pdfs/PHY302F_2024-25_Official_Exam_Paper.pdf) • [2025-26 PDF](academic/semester-exams/assets/pdfs/PHY302F_2025-26_Official_Exam_Paper.pdf) |
-| **PHY 303F** | `Physics Laboratory` | Physics | 4 | Practical Curriculum | — | — | [Practical Copy PDF](academic/semester-exams/5th-sem/PHY303F/PHY%20303F%20Practical%20Copy.pdf) |
-| **TOTAL** | **B.Sc. Semester V Master Archive** | **Both** | **22** | **3 Academic Sessions** | **750** | **1,125** | [View Full Manifest](academic/semester-exams/assets/pdfs/semester_exams_manifest.json) |
-
----
-
-## 📑 14 High-Yield Formula Cheat Sheets
-
-All cheat sheets are formatted in vector PDF and accessible directly from the portal:
-
-| Section | Topic | Pages | Document Link |
-| :--- | :--- | :---: | :--- |
-| **Real Analysis** | Sequences of Real Numbers | 1 | [Sequence_of_Real_Numbers_Cheat_Sheet.pdf](academic/JAM/assets/cheat-sheets/Sequence_of_Real_Numbers_Cheat_Sheet.pdf) |
-| **Real Analysis** | Series of Real Numbers | 1 | [Series_of_Real_Numbers_Cheat_Sheet.pdf](academic/JAM/assets/cheat-sheets/Series_of_Real_Numbers_Cheat_Sheet.pdf) |
-| **Real Analysis** | Series Convergence Tests & Power Series | 2 | [Series_Convergence_Tests_Cheat_Sheet.pdf](academic/JAM/assets/cheat-sheets/Series_Convergence_Tests_Cheat_Sheet.pdf) |
-| **Real Analysis** | Continuity & Differentiability | 2 | [Continuity_and_Differentiability_Cheat_Sheet.pdf](academic/JAM/assets/cheat-sheets/Continuity_and_Differentiability_Cheat_Sheet.pdf) |
-| **Real Analysis** | Riemann Integration & Definite Integrals | 2 | [Riemann_Integration_Cheat_Sheet.pdf](academic/JAM/assets/cheat-sheets/Riemann_Integration_Cheat_Sheet.pdf) |
-| **Real Analysis** | Max/Min, L'Hospital & Power Series Operations | 2 | [Multivariable_and_Power_Series_Supplemental.pdf](academic/JAM/assets/cheat-sheets/Multivariable_and_Power_Series_Supplemental.pdf) |
-| **Calculus & ODE** | Functions of Several Variables | 1 | [Functions_of_Several_Variables_Cheat_Sheet.pdf](academic/JAM/assets/cheat-sheets/Functions_of_Several_Variables_Cheat_Sheet.pdf) |
-| **Calculus & ODE** | Integral Calculus (Double & Triple Integrals) | 2 | [Integral_Calculus_Cheat_Sheet.pdf](academic/JAM/assets/cheat-sheets/Integral_Calculus_Cheat_Sheet.pdf) |
-| **Calculus & ODE** | Ordinary Differential Equations (ODE) | 1 | [Differential_Equations_Cheat_Sheet.pdf](academic/JAM/assets/cheat-sheets/Differential_Equations_Cheat_Sheet.pdf) |
-| **Algebra & Linear Algebra** | Basic Algebra (P&C, Binomial Theorem) | 1 | [Basic_Algebra_Cheat_Sheet.pdf](academic/JAM/assets/cheat-sheets/Basic_Algebra_Cheat_Sheet.pdf) |
-| **Algebra & Linear Algebra** | Linear Algebra Master Sheet (Matrices & Eigenvalues) | 3 | [Linear_Algebra_Master_Cheat_Sheet.pdf](academic/JAM/assets/cheat-sheets/Linear_Algebra_Master_Cheat_Sheet.pdf) |
-| **Algebra & Linear Algebra** | Finite Dimensional Vector Spaces | 1 | [Linear_Algebra_Vector_Spaces_Cheat_Sheet.pdf](academic/JAM/assets/cheat-sheets/Linear_Algebra_Vector_Spaces_Cheat_Sheet.pdf) |
-| **Algebra & Linear Algebra** | Group Theory Quick Reference | 1 | [Group_Theory_Summary.pdf](academic/JAM/assets/cheat-sheets/Group_Theory_Summary.pdf) |
-| **Algebra & Linear Algebra** | Group Theory Master Sheet (Gallian Review) | 2 | [Group_Theory_Master_Cheat_Sheet.pdf](academic/JAM/assets/cheat-sheets/Group_Theory_Master_Cheat_Sheet.pdf) |
+| **MAT 301F** | `Ring Theory & Linear Algebra` | Mathematics | 4 | 2023–24, 2024–25, 2025–26 | 150 | 225 | [2023-24 PDF](academic/UNPG/assets/pdfs/MAT301F_2023-24_Official_Exam_Paper.pdf) • [2024-25 PDF](academic/UNPG/assets/pdfs/MAT301F_2024-25_Official_Exam_Paper.pdf) • [2025-26 PDF](academic/UNPG/assets/pdfs/MAT301F_2025-26_Official_Exam_Paper.pdf) |
+| **MAT 302F** | `Tensor Analysis` | Mathematics | 3 | 2023–24, 2024–25, 2025–26 | 150 | 225 | [2023-24 PDF](academic/UNPG/assets/pdfs/MAT302F_2023-24_Official_Exam_Paper.pdf) • [2024-25 PDF](academic/UNPG/assets/pdfs/MAT302F_2024-25_Official_Exam_Paper.pdf) • [2025-26 PDF](academic/UNPG/assets/pdfs/MAT302F_2025-26_Official_Exam_Paper.pdf) |
+| **MAT 303F** | `Differential Geometry` | Mathematics | 3 | 2023–24, 2024–25, 2025–26 | 150 | 225 | [2023-24 PDF](academic/UNPG/assets/pdfs/MAT303F_2023-24_Official_Exam_Paper.pdf) • [2024-25 PDF](academic/UNPG/assets/pdfs/MAT303F_2024-25_Official_Exam_Paper.pdf) • [2025-26 PDF](academic/UNPG/assets/pdfs/MAT303F_2025-26_Official_Exam_Paper.pdf) |
+| **PHY 301F** | `Classical & Statistical Mechanics` | Physics | 4 | 2023–24, 2024–25, 2025–26 | 150 | 225 | [2023-24 PDF](academic/UNPG/assets/pdfs/PHY301F_2023-24_Official_Exam_Paper.pdf) • [2024-25 PDF](academic/UNPG/assets/pdfs/PHY301F_2024-25_Official_Exam_Paper.pdf) • [2025-26 PDF](academic/UNPG/assets/pdfs/PHY301F_2025-26_Official_Exam_Paper.pdf) |
+| **PHY 302F** | `Quantum Mechanics & Spectroscopy` | Physics | 4 | 2023–24, 2024–25, 2025–26 | 150 | 225 | [2023-24 PDF](academic/UNPG/assets/pdfs/PHY302F_2023-24_Official_Exam_Paper.pdf) • [2024-25 PDF](academic/UNPG/assets/pdfs/PHY302F_2024-25_Official_Exam_Paper.pdf) • [2025-26 PDF](academic/UNPG/assets/pdfs/PHY302F_2025-26_Official_Exam_Paper.pdf) |
+| **PHY 303F** | `Physics Laboratory` | Physics | 2 | Practical Curriculum | — | — | [Practical Copy PDF](academic/UNPG/5th-sem/PHY303F/PHY%20303F%20Practical%20Copy.pdf) |
+| **TOTAL** | **B.Sc. Semester V Master Archive** | **Both** | **20** | **3 Academic Sessions** | **750** | **1,125** | [View Full Manifest](academic/UNPG/assets/pdfs/semester_exams_manifest.json) |
 
 ---
 
@@ -333,126 +259,115 @@ Semester tests are evaluated according to official NEP 2020 university examinati
 
 ## 📂 Repository Architecture
 
-The project is cleanly decoupled into dedicated functional domains while maintaining 100% backward compatibility for all URLs, GitHub Pages routing, and bookmarks:
+The project is organized into clean functional domains while preserving legacy URL redirects via `404.html` and redirect stub directories:
 
 ```text
 vaibhavgeometer.github.io/
 │
+├── index.html                                 # Personal portfolio landing page & project showcase
+├── art/                                       # 🎨 Original digital artwork gallery (4 artworks + lightbox)
+│   └── index.html
+├── contact/                                   # ✉️ Contact page with email copy, Linktree & GitHub
+│   └── index.html
+├── 404.html                                   # Dynamic client-side router & legacy URL redirect handler
+├── css/
+│   └── portfolio.css                          # Portfolio glassmorphism design system stylesheet
+├── js/                                        # Shared site-wide JavaScript modules
+│   ├── calculator.js                          # Shunting-yard virtual scientific calculator
+│   ├── jspdf.umd.min.js                       # Client-side PDF library
+│   ├── jspdf.plugin.autotable.min.js          # PDF table generation plugin
+│   ├── last-updated.js                        # Dynamic IST last-updated footer formatter
+│   ├── mathjax_config.js                      # MathJax 3 TeX SVG configuration
+│   ├── portfolio-ui.js                        # Mobile nav, copy-email & art lightbox controller
+│   ├── theme.js                               # Dark/light theme toggle & persistence
+│   └── unified_sync.js                        # Unified cross-portal Cloudflare KV sync engine
+├── images/                                    # Portfolio avatar & digital artworks
+│   ├── vaibhav.jpg
+│   └── art/                                   # artwork_1.jpg .. artwork_4.png
+│
 ├── academic/                                  # 🎓 Academic & Examination Ecosystem
-│   ├── index.html                             # Academic hub, exam selector & degree records
-│   ├── JAM/                                   # Complete IIT JAM Mathematics Portal
-│   │   ├── index.html                         # Main JAM examination portal, test selector & tracker
-│   │   ├── analytics/                         # 📊 22-Year Project Statistics & Analytics Report
-│   │   │   └── index.html                     # Interactive analytics dashboard & empirical study
-│   │   ├── cloudflare-worker/                 # ☁️ 6-Digit KV cloud sync edge worker
-│   │   │   ├── worker.js                      # Edge Cloudflare Worker script
-│   │   │   ├── wrangler.toml                  # Cloudflare Wrangler deployment configuration
-│   │   │   └── README.md                      # Quick deployment instructions
-│   │   ├── countdown/                         # Live JAM 2027 countdown timer
-│   │   ├── mock-test/                         # Authentic CBT examination simulator
-│   │   │   ├── test.html                      # Real CBT testing interface & scientific calculator
-│   │   │   ├── css/app.css                    # CBT test simulator stylesheet & difficulty chips
-│   │   │   └── js/                            # CBT test engine, scientific calculator, result scorecard
-│   │   ├── css/                               # Portal stylesheet (style.css, tracker.css)
-│   │   ├── js/                                # Core logic & analytics engines:
-│   │   │   ├── main.js                        # Portal navigation, theme & tab switching
-│   │   │   ├── pyq_difficulty.js              # 5-tier difficulty engine & pattern-based inference
-│   │   │   ├── pyq_tracker.js                 # 885 PYQ tracker, semantic search & question bank
-│   │   │   ├── stats.js                       # Daily solving velocity, study streaks & topic mastery
-│   │   │   ├── cloud_sync.js                  # Google Drive & JSON progress synchronization
-│   │   │   ├── custom_pdf_generator.js        # Difficulty-aware custom test & PDF compiler
-│   │   │   └── questions_data.js              # Compiled questions metadata dataset
-│   │   └── assets/                            # 56 Mock PDFs, PYQs, Formula Sheets, Answer Keys, Analytics PDF
+│   ├── index.html                             # Academic hub, portal selector & overview
+│   ├── JAM/                                   # 🚀 IIT JAM Mathematics (MA) Portal
+│   │   ├── index.html                         # Main JAM portal, test selector & PYQ tracker
+│   │   ├── analytics/index.html               # 22-Year empirical statistics & analytics dashboard
+│   │   ├── countdown/index.html               # Live IIT JAM 2027 countdown timer
+│   │   ├── cloudflare-worker/                 # Edge KV cloud sync worker (worker.js, wrangler.toml)
+│   │   ├── css/                               # style.css, tracker.css
+│   │   ├── js/                                # main.js, pyq_master_data.js, pyq_tracker.js, pyq_difficulty.js, stats.js, custom_pdf_generator.js, cloud_sync.js
+│   │   ├── mock-test/                         # Authentic CBT exam simulator
+│   │   │   ├── index.html                     # Redirect to JAM portal
+│   │   │   ├── test.html                      # CBT testing interface
+│   │   │   ├── css/app.css                    # CBT simulator stylesheet
+│   │   │   └── js/                            # questions_data.js, test_engine.js, results.js
+│   │   └── assets/                            # Exam PDFs, datasets, keys & cropped screenshots
 │   │       ├── IIT_JAM_MA_Project_Statistics_and_Analytics_Report.pdf
 │   │       ├── MA2005-2026_Original_PYQs.pdf  # 22-Year original question papers
 │   │       ├── Syllabus.pdf                   # Official examination syllabus
-│   │       ├── Mock Tests_PDF/                # 56 publication-quality LaTeX test PDFs
-│   │       ├── PYQs_Answer Keys/              # Master verified answer keys
-│   │       ├── PYQs_Screenshots/              # Original question paper cropped screenshots
-│   │       └── cheat-sheets/                  # 14 high-yield formula cheat sheets
+│   │       ├── iit_jam_pyqs_categorized.json  # Categorized 885-PYQ metadata
+│   │       ├── Mock Tests_PDF/                # 59 Typst-compiled PDFs & mock_tests_manifest.json
+│   │       ├── PYQs_Answer Keys/              # Verified official answer keys
+│   │       └── PYQs_Screenshots/              # 885 cropped question PNGs
 │   │
-│   ├── semester-exams/                        # 📚 UNPG BSc Math & Physics Semester Exams Hub
-│   │   ├── index.html                         # Semester exams portal UI, course matrix & resources
-│   │   ├── css/style.css                      # Semester exam portal stylesheet
-│   │   ├── js/                                # Main portal navigation & dynamic PDF generators:
-│   │   │   ├── main.js                        # Course filtering, paper cards & video solution rendering
-│   │   │   └── custom_pdf_generator.js        # In-browser test & PDF compiler
-│   │   ├── 5th-sem/                           # Syllabus PDF, PYQs & MCQ materials:
-│   │   │   ├── 5th Sem Syllabus.pdf           # Official university NEP 2020 syllabus regulation
-│   │   │   ├── MAT301F/                       # MAT301F MCQ repository
-│   │   │   ├── MAT303F/                       # MAT303F MCQ repository
-│   │   │   ├── PHY301F/                       # Classical & statistical mechanics PYQ
-│   │   │   ├── PHY302F/                       # Quantum mechanics PYQ
-│   │   │   └── PHY303F/                       # Practical copy & departmental notices
-│   │   ├── assets/
-│   │   │   ├── pdfs/                          # 15 publication-grade official exam PDFs & manifest:
-│   │   │   │   └── semester_exams_manifest.json
-│   │   │   └── screenshots/                   # Cropped question screenshots for all 750 MCQs
-│   │   └── mock-test/                         # Authentic CBT exam simulator for semester tests:
-│   │       ├── test.html                      # Real CBT testing interface & question palette
-│   │       ├── css/app.css                    # CBT test simulator stylesheet
-│   │       └── js/                            # Test engine, calculator, questions data & results
-│   │
-│   ├── CUET-PG/                               # CUET-PG Mathematics Archive (2024, 2025, 2026 PDFs)
-│   ├── unpg-results/                          # 🏛️ UNPG BSc Mathematics Results Lookup Portal
-│   │   ├── index.html                         # Results portal UI, student finder & leaderboards
-│   │   ├── css/results.css                    # Results portal stylesheet & glassmorphic cards
-│   │   ├── js/                                # Search engine & cohort dataset:
-│   │   │   ├── app.js                         # Student search, profile modal & topper tables
-│   │   │   └── results_data.js                # Compiled marks & ranking data for 70 students
-│   │   └── assets/                            # Master & individual student result PDFs:
-│   │       ├── semesters/                     # Semesters I–IV master university compilation sheets
+│   ├── UNPG/                                  # 📚 Unified UNPG BSc Math (2024–2028) Portal
+│   │   ├── index.html                         # Semester V exams, PYQ tracker, timetable & cohort results
+│   │   ├── css/                               # style.css, tracker.css, results.css
+│   │   ├── js/                                # main.js, app.js, results_data.js, pyq_tracker.js, pyq_difficulty.js, stats.js, custom_pdf_generator.js, cloud_sync.js
+│   │   ├── 5th-sem/                           # Official syllabus PDF, UPH MCQ banks, PYQs & PHY303F lab files
+│   │   ├── mock-test/                         # Semester CBT exam simulator (test.html, app.css, js/)
+│   │   └── assets/
+│   │       ├── pdfs/                          # 15 official exam PDFs & semester_exams_manifest.json
+│   │       ├── screenshots/                   # 750 cropped university MCQ PNGs
+│   │       ├── semesters/                     # Semesters I–IV master compilation PDFs
 │   │       └── students/                      # 70 consolidated individual student scorecards
 │   │
-│   └── scripts/                               # Data pipeline, Typst/Python & Node.js PDF compilers:
+│   ├── CUET-PG/                               # 📄 CUET-PG Mathematics Archive (2024, 2025, 2026 PDFs)
+│   │   └── index.html
+│   ├── countdown/                             # Legacy redirect → academic/JAM/countdown/
+│   ├── mock-test/                             # Legacy redirect → academic/JAM/mock-test/
+│   ├── semester-exams/                        # Legacy redirect → academic/UNPG/
+│   ├── unpg-results/                          # Legacy redirect → academic/UNPG/#results
+│   └── scripts/                               # Data pipeline, Typst/Python & Node.js PDF compilers
 │       ├── generate_all_15_exam_pdfs.js       # Batch 15 semester exam PDFs generator (Node.js/Chrome)
 │       ├── generate_project_statistics_pdf.py # Analytics report PDF generator (Typst)
 │       ├── generate_out_of_syllabus_pdf.py    # Out-of-syllabus archive PDF compiler (Typst)
-│       ├── generate_all_mock_test_pdfs.py     # Batch 56 mock tests PDF compiler (Typst)
+│       ├── generate_all_mock_test_pdfs.py     # Batch 56 in-syllabus mock test PDFs compiler (Typst)
 │       ├── generate_all_22_years_data.py      # Master question dataset compiler (Python)
 │       ├── extract_pyqs_screenshots.py        # Question screenshot extraction tool (PyMuPDF)
 │       └── extract_all_pyqs_2005_2021.py      # Historical question extractor (PyMuPDF)
 │
-├── css/                                       # 🌐 Glassmorphism design system & portal stylesheet
-│   └── portfolio.css
-├── 404.html                                   # Dynamic client-side router & 404 handler
-├── index.html                                 # Personal portfolio landing page & academic showcase
-├── scratch/                                   # 📝 Development utilities & verification scripts
-├── .gitignore                                 # Git ignore specifications
+├── robots.txt                                 # Crawler rules
+├── sitemap.xml                                # XML sitemap
+├── .hintrc                                    # Webhint configuration
+├── .gitignore                                 # Git ignore rules
 ├── LICENSE                                    # MIT License
 └── README.md                                  # Master repository documentation
 ```
-
-> **Note on Zero Regressions:** Core entry points (`index.html`, `academic/`, `academic/JAM/`, `academic/semester-exams/`, `academic/CUET-PG/`, `academic/unpg-results/`, `404.html`) remain fully accessible and functional to prevent broken bookmarks and preserve search indexing.
 
 ---
 
 ## 🛠 Technology Stack
 
-- **Frontend Core**: Pure HTML5, Vanilla CSS3 (Custom CSS Variables, Grid/Flexbox, Dark & Light Mode), Vanilla ES6+ JavaScript.
-- **Zero Build**: Requires **no npm install, webpack, vite, or node builds** to run or deploy.
+- **Frontend Core**: Pure HTML5, Vanilla CSS3 (CSS Custom Properties, Grid/Flexbox, Dark & Light Mode), Vanilla ES6+ JavaScript.
+- **Zero Build**: Requires **no `npm install`, webpack, vite, or bundler** to run or deploy.
 - **PDF Compilation**:
   - Typst (`typst` Python API for publication-quality batch PDF generation for IIT JAM).
-  - Headless Chrome via Node.js (`generate_all_15_exam_pdfs.js` for publication-grade semester exam PDFs).
-  - jsPDF (`jspdf.umd.min.js` + `autotable` for in-browser on-demand dynamic test compilation).
-- **Math Typesetting**: [MathJax 3](https://www.mathjax.org/) configured with TeX SVG rendering.
+  - Headless Chrome via Node.js (`generate_all_15_exam_pdfs.js` for semester exam PDFs).
+  - jsPDF (`js/jspdf.umd.min.js` + `js/jspdf.plugin.autotable.min.js` for in-browser custom test PDFs).
+- **Math Typesetting**: [MathJax 3](https://www.mathjax.org/) configured with TeX SVG rendering (`js/mathjax_config.js`).
 - **Data Pipeline**: Python 3 (`PyMuPDF` / `fitz`, `typst`, `json`, `re`) & Node.js.
-- **Edge Functions**: Cloudflare Worker with Cloudflare KV storage (`academic/JAM/cloudflare-worker/`).
-- **Hosting & CI/CD**: [GitHub Pages](https://pages.github.com/).
+- **Edge Functions**: Cloudflare Worker with KV storage (`academic/JAM/cloudflare-worker/`).
+- **Hosting**: [GitHub Pages](https://pages.github.com/).
 
 ---
 
 ## 🚀 Running Locally
 
-Because the portal is built using standard web standards without heavy build tooling, you can run it locally with any simple HTTP server:
+Because the portal uses standard web technologies without build tooling, you can serve it locally with any static HTTP server:
 
 ### Option 1: Python 3
 ```bash
-# Clone the repository
 git clone https://github.com/vaibhavgeometer/vaibhavgeometer.github.io.git
 cd vaibhavgeometer.github.io
-
-# Start local server
 python -m http.server 8000
 ```
 Open **[http://localhost:8000](http://localhost:8000)** in your web browser.
@@ -463,7 +378,7 @@ npx serve .
 ```
 
 ### Option 3: Direct Browser File
-Simply double-click or open `index.html` directly in Chrome, Edge, Firefox, Brave, or Safari.
+Open `index.html` directly in Chrome, Edge, Firefox, Brave, or Safari. *(Note: Local HTTP server is recommended for `fetch`-based features and relative routing.)*
 
 ---
 
@@ -472,106 +387,66 @@ Simply double-click or open `index.html` directly in Chrome, Edge, Firefox, Brav
 ### 1. Re-generating Master Dataset (`questions_data.js`)
 If you modify question metadata in `academic/JAM/assets/iit_jam_pyqs_categorized.json` or answer keys:
 ```bash
-# Navigate to the academic directory
 cd academic
-
-# Compile master questions dataset
 python scripts/generate_all_22_years_data.py
 ```
-This compiles all `22` Year Tests, `27` Era Subtopic Tests, and `9` Full-Archive Tests, mapping them to the respective Mock Test PDFs and Answer Keys in `academic/JAM/mock-test/js/questions_data.js`.
+This compiles all `22` Year Tests, `27` Era Subtopic Tests, and `9` Full-Archive Tests into `academic/JAM/mock-test/js/questions_data.js`.
 
-### 2. Re-generating All 56 JAM Mock Test PDFs
-To batch compile all 56 publication-quality LaTeX-formatted mock test PDFs:
+### 2. Re-generating All 59 JAM Mock Test PDFs
+To batch compile all 56 in-syllabus PDFs plus the 3 Out-of-Syllabus legacy PDFs (59 total in `mock_tests_manifest.json`):
 ```bash
-# Ensure dependencies are installed
 pip install typst PyMuPDF
-
-# Navigate to the academic directory
 cd academic
-
-# Run batch PDF generator
 python scripts/generate_all_mock_test_pdfs.py
+python scripts/generate_out_of_syllabus_pdf.py
 ```
-This compiles all 56 PDFs into `academic/JAM/assets/Mock Tests_PDF/` and generates `mock_tests_manifest.json`.
+Outputs are written to `academic/JAM/assets/Mock Tests_PDF/` alongside `mock_tests_manifest.json`.
 
 ### 3. Re-generating 22-Year Project Statistics & Analytics PDF
-To compile the publication-grade 10-page vector PDF report for the 22-Year IIT JAM Mathematics project:
+To compile the 10-page vector PDF report for the 22-Year IIT JAM Mathematics project:
 ```bash
 cd academic
 python scripts/generate_project_statistics_pdf.py
 ```
 This compiles `academic/JAM/assets/IIT_JAM_MA_Project_Statistics_and_Analytics_Report.pdf`.
 
-### 4. Re-generating Out-of-Syllabus Legacy Problem PDFs
-To re-compile the 87 isolated out-of-syllabus legacy questions across the Classic and CBT eras:
-```bash
-cd academic
-python scripts/generate_out_of_syllabus_pdf.py
-```
-This compiles all 3 legacy test PDFs in `academic/JAM/assets/Mock Tests_PDF/`.
-
-### 5. Re-generating All 15 Semester Exam PDFs (`generate_all_15_exam_pdfs.js`)
-To compile all 15 publication-grade semester examination papers with questions and master answer key matrices:
+### 4. Re-generating All 15 Semester Exam PDFs (`generate_all_15_exam_pdfs.js`)
+To compile all 15 semester examination papers with questions and master answer key matrices:
 ```bash
 cd academic
 node scripts/generate_all_15_exam_pdfs.js
 ```
-This compiles all 15 PDFs into `academic/semester-exams/assets/pdfs/` and regenerates `semester_exams_manifest.json`.
+This compiles all 15 PDFs into `academic/UNPG/assets/pdfs/` and regenerates `semester_exams_manifest.json`.
 
 ---
 
 ## 🚀 Recent Updates
 
-### November 2026 — GitHub Integration, Open Source Showcase & Profile Enhancement
-- **GitHub Software Projects Showcase (`index.html`)**: Added dedicated open-source repository cards highlighting `vaibhavgeometer.github.io`, `DDU-Result-Finder`, and `Vaibhav-Learns-Coding` with language indicators and direct repository links.
-- **GitHub Profile & Bio Integration**: Enriched homepage hero and contact hubs with verified GitHub profile metadata (`@vaibhavgeometer`, location, university affiliation, and interests).
-- **Interactive Contact & Nav Channels**: Added GitHub profile links across top navigation bars, contact cards, and site footers.
+### November 2026 — Unified Cloud Sync Hardening, Asset Compression & Shared Refactor
+- **Hardened Unified Cloud Sync (`js/unified_sync.js`, `worker.js`)**: Consolidated JAM and UNPG sync into a single site-wide engine featuring `VP-XXXX-XXXX` pass codes, SHA-256 hashed write-token protection (`CODE.TOKEN`), optimistic concurrency (`If-Match` / `409 Conflict`), CORS allowlists, and edge rate limiting.
+- **Shared Frontend Modules (`js/`)**: Extracted shared theme toggle (`js/theme.js`), scientific calculator (`js/calculator.js`), MathJax config (`js/mathjax_config.js`), and UI interactions (`js/portfolio-ui.js`), plus canonical and OpenGraph metadata across pages.
+- **Asset & Mobile Optimization**: Compressed exam PDFs and avatar image to keep the repository under 1 GB, fixed mobile horizontal overflow across views, and added Safari vendor prefixes.
 
-### November 2026 — Art Gallery, Contact Portal & Portfolio Personalization
-- **Art Gallery (`art/` & `images/art/`)**: Deployed dedicated digital art gallery showcasing original digital illustrations and designs: Geometric Color Partition, Sunny Landscape & Tower, and Cosmic Orbits & Planetary System.
-- **Contact Portal (`contact/`)**: Integrated direct contact information with interactive email links (`vaibhav27182@gmail.com`) and Linktree connection (`linktr.ee/vaibhavgeometer`).
-- **Profile Avatar & OpenGraph Metadata**: Added official portrait to hero banner and configured OpenGraph and Twitter card image previews for social sharing.
+### November 2026 — Unified UNPG Portal (`academic/UNPG/`) & Exam Timetable Countdowns
+- **Unified UNPG BSc Math Portal**: Consolidated `semester-exams` and `unpg-results` into [`academic/UNPG/`](academic/UNPG/) (preserving legacy redirects) with a 750-question PYQ tracker, 5-tier difficulty engine, custom PDF builder, study analytics, and lazy-loaded Semesters I–IV cohort results (`70` students, `42` course toppers).
+- **Live 5th Sem Exam Time Table**: Added end-term exam schedule tracking with live days/hrs/min/sec countdown timers (`PHY303F` practical schedule & instructions).
 
-### November 2026 — UNPG BSc Math & Physics Semester V Examination Portal & Official Exam Papers
-- **15 Official Question Papers & 750 MCQs (`academic/semester-exams/`)**: Launched a comprehensive semester examination study portal for UNPG Padrauna & DDU Gorakhpur University (NEP 2020), providing 15 official examination papers from 2023 through 2026 across `MAT301F`, `MAT302F`, `MAT303F`, `PHY301F`, and `PHY302F`.
-- **750 High-Resolution Question Screenshots & Master Keys**: Cropped and cataloged all 750 questions with clear options and verified answer keys.
-- **16 Complete YouTube Video Solutions**: Embedded and linked full video solution walkthroughs for each course and session.
-- **CBT Examination Simulator**: Adapted the CBT mock test engine with authentic university marking (+1.5 marks, 0 penalty, 90 mins).
-- **Batch PDF Generator (`generate_all_15_exam_pdfs.js`)**: Automated publication-grade PDF compiler generating print-ready exam papers with master answer keys and `semester_exams_manifest.json`.
+### November 2026 — 22-Year IIT JAM Analytics, CUET-PG Expansion & Portfolio Polish
+- **22-Year IIT JAM Mathematics Analytics (`academic/JAM/analytics/`)**: Published empirical analysis across 885 questions and 2,000 marks alongside the 10-page vector PDF report.
+- **CUET-PG Archive (`academic/CUET-PG/`)**: Added dedicated landing page and official `2024`, `2025`, and `2026` question papers.
+- **Portfolio Showcase (`index.html`, `art/`, `contact/`)**: Added GitHub open-source repository cards (`vaibhavgeometer.github.io`, `DDU-Result-Finder`, `Vaibhav-Learns-Coding`), expanded Art Gallery to 4 original works with a keyboard-navigable lightbox modal, and added one-click email copying.
 
-### November 2026 — 22-Year IIT JAM Mathematics Analytics Report & Statistics Dashboard
-- **Comprehensive Empirical Study (`academic/JAM/analytics/`)**: Launched an in-depth analytics article and interactive web dashboard breaking down 885 official questions, 2,000 total marks, domain weightages, cognitive difficulty hierarchy, and testing eras (2005–2026).
-- **Publication-Quality Vector PDF Report**: Typeset and released a 10-page vector PDF report (`academic/JAM/assets/IIT_JAM_MA_Project_Statistics_and_Analytics_Report.pdf`) with high-resolution charts, tables, and strategic preparation takeaways for aspirants.
-
-### November 2026 — UNPG BSc Mathematics (2024–2028) Results Portal
-- **Cohort Examination Records (`academic/unpg-results/`)**: Deployed a dedicated examination portal for all 70 students of UNPG Padrauna (DDU Gorakhpur University, NEP 2020 4-Year Undergraduate Program), featuring instant student search by roll number or name, merit leaderboards, 42 course toppers, 4 semester master compilation PDFs, and 70 individual consolidated scorecards.
-
-### November 2026 — CUET-PG Mathematics Archive Expansion
-- **Official Question Papers (2024–2026)**: Expanded the CUET-PG repository in `academic/CUET-PG/` to include full official master question papers for 2024, 2025, and 2026 for comprehensive postgraduate entrance preparation.
-
-### November 2026 — Architecture Refactoring & Asset Standardization
-- **CSS Modularization (`css/portfolio.css`)**: Centralized design system stylesheet into `css/portfolio.css`, updating all relative link imports and 404 router aliases.
-- **Documentation & Relative Link Audit**: Updated all relative documentation links across `README.md` to reflect the modular domain hierarchy, ensuring 100% valid links when browsing directly on GitHub.
-
-### November 2026 — Universal PYQ Tracker, 5-Tier Difficulty Engine & Study Analytics Launch
-- **IIT JAM 5-Tier Difficulty Engine (`pyq_difficulty.js`)**: Developed and deployed a standardized 5-level difficulty taxonomy (🟢 Very Easy, 🔵 Easy, 🟡 Medium, 🟠 Hard, 🟣 Hardest) across all 885 official PYQs. Includes an automated exam-structure inference fallback engine (distinguishing 1M/2M MCQs, MSQs, and NATs) with user override persistence in `localStorage`.
-- **Universal PYQ Tracker & Question Search Engine (`pyq_tracker.js`, `tracker.css`)**: Built an interactive searchable question bank covering all 885 PYQs with instant status toggles (Unattempted, Solved, Incorrect, Starred), custom notes modal, high-resolution original paper screenshots, official answer keys, and semantic concept search aliasing (e.g., `differential equations`, `eigenvalues`, `abelian groups`).
-- **Study Stats, Streaks & Topic Mastery Analytics Engine (`stats.js`)**: Real-time tracking of daily questions solved, current/best study streaks, weekly/monthly solving velocity, subject topic mastery breakdowns, and exam forecast targets.
-- **Cloud Sync (`cloud_sync.js` & `cloudflare-worker/`)**: Google Drive, JSON import/export, and zero-login 6-digit Cloudflare KV edge worker integration to sync question progress, custom notes, bookmarks, and test history across multiple devices.
-- **Difficulty-Filtered Custom Tests & PDFs**: Extended `custom_pdf_generator.js` and CBT test generator to support filtering by difficulty tiers, enabling students to compile tailored mock tests and publication-grade LaTeX PDFs targeting specific difficulty levels.
-
-### August 2026 — JAM Portal & CBT Simulator Code Audit
-- **Simulator Engine Improvements**: Fixed an issue where the `C` keyboard shortcut for Option C conflicted with clearing responses. Refined the NAT evaluation logic for exact value single-answer keys to a strict `0.001` tolerance. Added support for hyphen (`-`) as a valid range delimiter.
-- **Custom Generator Enhancements**: Fixed silent truncation of multi-line titles on the cover page. Improved the robustness of question count chip syncing via `data-count` attributes.
-- **Data Pipeline**: Improved PDF generation path portability (removed absolute Typst `/` image paths) and optimized manifest newline rendering for cross-OS compatibility.
+### August 2026 — JAM Portal & CBT Simulator Audit
+- **Simulator Engine Fixes**: Resolved shortcut conflicts, refined NAT single-value evaluation (`0.001` tolerance), and added hyphen (`-`) range parsing.
+- **Custom Generator & Pipeline**: Fixed long cover titles and made Typst PDF image paths portable across OSes.
 
 ---
 
 ## 📄 License & Attribution
 
 - **Source Code & Materials**: Released under the [MIT License](LICENSE).
-- **Exam Content**: All official questions, question screenshots, syllabus descriptions, and master answer keys are sourced from official examination bodies:
-  - **IIT JAM**: Official examination papers conducted by various Indian Institutes of Technology (2005–2026).
+- **Exam Content**: Official questions, screenshots, syllabi, and master answer keys belong to their respective examination bodies:
+  - **IIT JAM**: Official examination papers conducted by Indian Institutes of Technology (2005–2026).
   - **UNPG & DDUGU**: Official end-semester examination papers and curricula of Udit Narayan Post Graduate College (UNPG) Padrauna & Deen Dayal Upadhyaya Gorakhpur University (NEP 2020).
   - **CUET-PG**: National Testing Agency (NTA) official postgraduate question papers (2024–2026).
-- **Curated & Developed with ❤️ by [Vaibhav Priyadarshi](https://github.com/vaibhavgeometer)**.
+- **Curated & Developed by [Vaibhav Priyadarshi](https://github.com/vaibhavgeometer)**.
