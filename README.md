@@ -279,6 +279,7 @@ vaibhavgeometer.github.io/
 │   ├── last-updated.js                        # Dynamic IST last-updated footer formatter
 │   ├── mathjax_config.js                      # MathJax 3 TeX SVG configuration
 │   ├── portfolio-ui.js                        # Mobile nav, copy-email & art lightbox controller
+│   ├── qrcode.min.js                          # Pure-JS client-side QR code generator (MIT)
 │   ├── theme.js                               # Dark/light theme toggle & persistence
 │   └── unified_sync.js                        # Unified cross-portal Cloudflare KV sync engine
 ├── images/                                    # Portfolio avatar & digital artworks

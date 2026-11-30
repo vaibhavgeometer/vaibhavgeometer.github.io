@@ -15,6 +15,56 @@
     return;
   }
 
+  const CURRENT_SCRIPT_SRC =
+    (document.currentScript && document.currentScript.src) ||
+    (document.querySelector('script[src*="cloud_sync.js"]')?.src) ||
+    '';
+
+  let qrLoadPromise = null;
+  function ensureQrLibraryLoaded() {
+    if (typeof window.qrcode === 'function') return Promise.resolve(true);
+    if (qrLoadPromise) return qrLoadPromise;
+    qrLoadPromise = new Promise((resolve) => {
+      let src = '/js/qrcode.min.js';
+      if (CURRENT_SCRIPT_SRC) {
+        try { src = new URL('../../../js/qrcode.min.js', CURRENT_SCRIPT_SRC).href; } catch (e) {}
+      }
+      const script = document.createElement('script');
+      script.src = src;
+      script.async = true;
+      script.onload = () => resolve(typeof window.qrcode === 'function');
+      script.onerror = () => { qrLoadPromise = null; resolve(false); };
+      document.head.appendChild(script);
+    });
+    return qrLoadPromise;
+  }
+
+  function buildLocalQrSvg(text, className) {
+    if (typeof window.qrcode !== 'function' || !text) return '';
+    try {
+      const qr = window.qrcode(0, 'M');
+      qr.addData(text);
+      qr.make();
+      const count = qr.getModuleCount();
+      const margin = 3;
+      const size = count + margin * 2;
+      const paths = [];
+      for (let r = 0; r < count; r++) {
+        for (let c = 0; c < count; c++) {
+          if (qr.isDark(r, c)) paths.push(`M${c + margin},${r + margin}h1v1h-1z`);
+        }
+      }
+      return (
+        `<svg class="${className}" viewBox="0 0 ${size} ${size}" role="img" aria-label="QR Code for Semester Cloud Sync" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg">` +
+        `<rect width="${size}" height="${size}" fill="#141825"/>` +
+        `<path d="${paths.join('')}" fill="#818cf8"/>` +
+        `</svg>`
+      );
+    } catch (e) {
+      return '';
+    }
+  }
+
   const STORAGE_KEYS = {
     TRACKER: 'sem_pyq_user_tracker_v1',
     SYNC_CODE: 'sem_cloud_sync_code',
@@ -495,7 +545,15 @@
         `;
       } else {
         const shareUrl = getShareableUrl();
-        const qrSrc = `https://api.qrserver.com/v1/create-qr-code/?size=160x160&margin=6&data=${encodeURIComponent(shareUrl)}`;
+        let qrHtml = buildLocalQrSvg(shareUrl, 'cloud-qr-img');
+        if (!qrHtml) {
+          qrHtml = '<span class="cloud-qr-loading" style="font-size:0.74rem;color:var(--text-muted);">Generating QR…</span>';
+          ensureQrLibraryLoaded().then((loaded) => {
+            const activeModal = document.getElementById('cloud-sync-modal');
+            if (!activeModal || activeModal.classList.contains('hidden')) return;
+            if (loaded) renderModalContent();
+          });
+        }
         const badgeCls = syncState === 'offline' || syncState === 'error'
           ? 'error'
           : (syncState === 'syncing' ? 'syncing' : 'synced');
@@ -520,7 +578,7 @@
 
           <div class="cloud-qr-section">
             <div class="cloud-qr-box">
-              <img src="${qrSrc}" alt="QR Code for Semester Cloud Sync" class="cloud-qr-img" loading="lazy" />
+              ${qrHtml}
             </div>
             <div class="cloud-qr-instructions">
               <strong>Scan with Phone / Tablet</strong>

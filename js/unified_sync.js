@@ -20,6 +20,84 @@
     return;
   }
 
+  const CURRENT_SCRIPT_SRC =
+    (document.currentScript && document.currentScript.src) ||
+    (document.querySelector('script[src*="unified_sync.js"]')?.src) ||
+    '';
+
+  let qrLoadPromise = null;
+  function getQrScriptUrl() {
+    if (CURRENT_SCRIPT_SRC) {
+      try {
+        return new URL('qrcode.min.js', CURRENT_SCRIPT_SRC).href;
+      } catch (e) {}
+    }
+    return '/js/qrcode.min.js';
+  }
+
+  function ensureQrLibraryLoaded() {
+    if (typeof window.qrcode === 'function') {
+      return Promise.resolve(true);
+    }
+    if (qrLoadPromise) return qrLoadPromise;
+
+    qrLoadPromise = new Promise((resolve) => {
+      const existing = document.querySelector('script[src*="qrcode.min.js"]');
+      if (existing) {
+        if (typeof window.qrcode === 'function') {
+          resolve(true);
+          return;
+        }
+        existing.addEventListener('load', () => resolve(typeof window.qrcode === 'function'), { once: true });
+        existing.addEventListener('error', () => {
+          qrLoadPromise = null;
+          resolve(false);
+        }, { once: true });
+        return;
+      }
+
+      const script = document.createElement('script');
+      script.src = getQrScriptUrl();
+      script.async = true;
+      script.onload = () => resolve(typeof window.qrcode === 'function');
+      script.onerror = () => {
+        qrLoadPromise = null;
+        resolve(false);
+      };
+      document.head.appendChild(script);
+    });
+
+    return qrLoadPromise;
+  }
+
+  function buildLocalQrSvg(text, className) {
+    if (typeof window.qrcode !== 'function' || !text) return '';
+    try {
+      const qr = window.qrcode(0, 'M');
+      qr.addData(text);
+      qr.make();
+      const count = qr.getModuleCount();
+      const margin = 3;
+      const size = count + margin * 2;
+      const paths = [];
+      for (let r = 0; r < count; r++) {
+        for (let c = 0; c < count; c++) {
+          if (qr.isDark(r, c)) {
+            paths.push(`M${c + margin},${r + margin}h1v1h-1z`);
+          }
+        }
+      }
+      return (
+        `<svg class="${className}" viewBox="0 0 ${size} ${size}" role="img" aria-label="Sync QR Code" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg">` +
+        `<rect width="${size}" height="${size}" fill="#141825"/>` +
+        `<path d="${paths.join('')}" fill="#818cf8"/>` +
+        `</svg>`
+      );
+    } catch (e) {
+      return '';
+    }
+  }
+
   // Unified Storage Keys
   const KEYS = {
     SYNC_CODE: 'site_cloud_sync_code',
@@ -1511,7 +1589,8 @@
         border: 1px solid rgba(255, 255, 255, 0.08);
       }
       [data-theme="light"] .vp-qr-row { background: #f8fafc; border-color: rgba(15, 23, 42, 0.08); }
-      .vp-qr-img { width: 108px; height: 108px; border-radius: 10px; max-width: 100%; }
+      .vp-qr-img { width: 108px; height: 108px; border-radius: 10px; max-width: 100%; display: block; flex-shrink: 0; }
+      .vp-qr-loading { width: 108px; height: 108px; border-radius: 10px; background: #141825; color: #94a3b8; font-size: 0.74rem; display: flex; align-items: center; justify-content: center; text-align: center; padding: 8px; flex-shrink: 0; }
       .vp-actions-grid {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
@@ -1665,7 +1744,25 @@
     const isLinked = !!state.syncCode;
     const currentCode = state.syncCode || '';
     const shareUrl = getShareableUrl(currentCode);
-    const qrUrl = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${encodeURIComponent(shareUrl)}&margin=6&bgcolor=141825&color=818cf8`;
+    let qrHtml = '';
+    if (isLinked && state.activeTab !== 'link-device') {
+      const svgMarkup = buildLocalQrSvg(shareUrl, 'vp-qr-img');
+      if (svgMarkup) {
+        qrHtml = svgMarkup;
+      } else {
+        qrHtml = '<div class="vp-qr-loading">Generating QR…</div>';
+        ensureQrLibraryLoaded().then((loaded) => {
+          const activeModal = document.getElementById('vaibhav-unified-sync-modal');
+          if (!activeModal || activeModal.classList.contains('hidden')) return;
+          if (loaded) {
+            renderModalContent();
+          } else {
+            const box = activeModal.querySelector('.vp-qr-loading');
+            if (box) box.textContent = 'QR unavailable offline';
+          }
+        });
+      }
+    }
 
     const payload = getLocalUnifiedPayload();
     const jamSolved = Object.entries(payload.jam.tracker.questions || {}).filter(([qId, q]) => isValidJamQuestionId(qId) && q && q.solved).length;
@@ -1739,7 +1836,7 @@
           </div>
 
           <div class="vp-qr-row">
-            <img src="${qrUrl}" alt="QR Code" class="vp-qr-img" onerror="this.style.display='none'">
+            ${qrHtml}
             <div style="flex:1;min-width:200px;font-size:0.82rem;">
               <strong>📱 Instant Phone / Device Sync</strong>
               <p style="margin:4px 0 8px;color:#94a3b8;">Scan with your camera or copy the private Magic Link (includes write access via URL hash).</p>
