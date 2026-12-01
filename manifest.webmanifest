@@ -1,0 +1,99 @@
+{
+  "id": "/",
+  "name": "Vaibhav Priyadarshi — Academic & Portfolio",
+  "short_name": "Vaibhav",
+  "description": "Personal website, UNPG BSc Math & IIT JAM Mathematics (MA) academic portals, CBT mock tests, and art gallery by Vaibhav Priyadarshi.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a0e17",
+  "theme_color": "#0a0e17",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "/images/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/images/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/images/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Academic Portals",
+      "short_name": "Academic",
+      "description": "Open Academic Portals & Results Hub",
+      "url": "/academic/",
+      "icons": [
+        {
+          "src": "/images/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "UNPG BSc Math Portal",
+      "short_name": "UNPG",
+      "description": "Open UNPG BSc Math Semester Exams & Results",
+      "url": "/academic/UNPG/",
+      "icons": [
+        {
+          "src": "/images/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "IIT JAM Mathematics",
+      "short_name": "IIT JAM",
+      "description": "Open 22-Year IIT JAM Mathematics Mock Tests & PYQs",
+      "url": "/academic/JAM/",
+      "icons": [
+        {
+          "src": "/images/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Art Gallery",
+      "short_name": "Art",
+      "description": "Open Original Digital Art Gallery",
+      "url": "/art/",
+      "icons": [
+        {
+          "src": "/images/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
