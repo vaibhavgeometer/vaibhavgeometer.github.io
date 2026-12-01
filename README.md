@@ -450,4 +450,4 @@ This compiles all 15 PDFs into `academic/UNPG/assets/pdfs/` and regenerates `sem
   - **IIT JAM**: Official examination papers conducted by Indian Institutes of Technology (2005–2026).
   - **UNPG & DDUGU**: Official end-semester examination papers and curricula of Udit Narayan Post Graduate College (UNPG) Padrauna & Deen Dayal Upadhyaya Gorakhpur University (NEP 2020).
   - **CUET-PG**: National Testing Agency (NTA) official postgraduate question papers (2024–2026).
-- **Curated & Developed by [Vaibhav Priyadarshi](https://github.com/vaibhavgeometer)**.
+- **Curated & Developed by [Vaibhav Priyadarshi](https://github.com/vaibhavgeometer)** · Vibecoded with **Antigravity IDE**.
