@@ -7,8 +7,8 @@
      - Cross-origin requests & large PDF archives bypass SW cache cleanly.
    ========================================================================== */
 
-const CORE_CACHE = 'vp-core-v1';
-const RUNTIME_CACHE = 'vp-runtime-v1';
+const CORE_CACHE = 'vp-core-v2';
+const RUNTIME_CACHE = 'vp-runtime-v2';
 const ACTIVE_CACHES = [CORE_CACHE, RUNTIME_CACHE];
 
 const CORE_ASSETS = [

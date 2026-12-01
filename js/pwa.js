@@ -171,7 +171,7 @@
     pillEl.setAttribute('aria-label', 'Install Web App');
 
     var label = document.createElement('span');
-    label.textContent = 'Install Vaibhav App';
+    label.textContent = 'Install Website App';
 
     var installBtn = document.createElement('button');
     installBtn.type = 'button';
