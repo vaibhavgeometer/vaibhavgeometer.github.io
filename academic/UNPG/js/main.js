@@ -706,7 +706,8 @@
 
       const diffMs = targetMs - now;
       if (diffMs <= 0) {
-        if (diffMs > -3 * 60 * 60 * 1000) {
+        const durationMin = Number(slot.getAttribute('data-exam-duration')) || 180;
+        if (diffMs > -durationMin * 60 * 1000) {
           slot.innerHTML = '<span class="timetable-badge-confirmed">🟢 Ongoing</span>';
         } else {
           slot.innerHTML = '<span class="timetable-badge-tba">✅ Completed</span>';
