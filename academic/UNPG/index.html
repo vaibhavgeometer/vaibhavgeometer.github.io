@@ -450,13 +450,145 @@
       color: var(--text-muted);
       margin-top: 0.12rem;
     }
+    #exam-timetable-body {
+      overflow-x: auto;
+      margin-top: 0.75rem;
+    }
+    .timetable-datetime-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.3rem;
+    }
+    @media (max-width: 768px) {
+      .timetable-header {
+        align-items: flex-start;
+      }
+      .timetable-title {
+        font-size: 1.08rem;
+        line-height: 1.35;
+      }
+      #exam-timetable-body {
+        overflow-x: visible;
+      }
+      .timetable-table {
+        border: none;
+        background: transparent;
+        border-radius: 0;
+        overflow: visible;
+      }
+      .timetable-table thead {
+        display: none;
+      }
+      .timetable-table tbody {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+      }
+      .timetable-table tbody tr {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 0.5rem 0.65rem;
+        align-items: center;
+        padding: 0.9rem;
+        border-radius: var(--radius-md);
+        border: 1px solid var(--border);
+        background: var(--bg-surface);
+      }
+      .timetable-table tbody tr.timetable-row-confirmed {
+        background: rgba(16, 185, 129, 0.06);
+        border-color: rgba(16, 185, 129, 0.25);
+      }
+      .timetable-table tbody tr.timetable-row-confirmed:hover {
+        background: rgba(16, 185, 129, 0.09);
+      }
+      .timetable-table tbody td {
+        display: block;
+        padding: 0;
+        border: none;
+        background: transparent !important;
+        min-width: 0;
+      }
+      .timetable-table tbody td:nth-child(1) {
+        grid-column: 1;
+        grid-row: 1;
+        font-size: 0.98rem;
+      }
+      .timetable-table tbody td:nth-child(3) {
+        grid-column: 2;
+        grid-row: 1;
+        justify-self: end;
+      }
+      .timetable-table tbody td:nth-child(2) {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        font-size: 0.96rem;
+        font-weight: 600;
+        color: var(--text-main);
+        line-height: 1.38;
+      }
+      .timetable-table tbody td:nth-child(4) {
+        grid-column: 1 / -1;
+        grid-row: 3;
+        padding-top: 0.15rem;
+      }
+      .timetable-datetime-wrap {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.4rem 0.65rem;
+      }
+      .timetable-table tbody td:nth-child(5) {
+        grid-column: 1 / -1;
+        grid-row: 4;
+      }
+      .timetable-table .exam-cd-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        width: 100%;
+        gap: 0.4rem;
+      }
+      .timetable-table .exam-cd-box {
+        min-width: 0;
+        padding: 0.38rem 0.25rem;
+      }
+      .timetable-table tbody td:nth-child(6) {
+        grid-column: 1 / -1;
+        grid-row: 5;
+        border-top: 1px dashed var(--border);
+        padding-top: 0.55rem;
+        margin-top: 0.1rem;
+      }
+      .timetable-table .timetable-details-list {
+        font-size: 0.81rem;
+        line-height: 1.48;
+        padding-left: 1rem;
+      }
+    }
     @media (max-width: 640px) {
       .timetable-card {
-        padding: 1rem;
+        padding: 0.95rem;
       }
-      .resource-table th, .resource-table td {
+      .resource-table:not(.timetable-table) th,
+      .resource-table:not(.timetable-table) td {
         padding: 0.65rem 0.7rem;
         font-size: 0.82rem;
+      }
+    }
+    @media (max-width: 480px) {
+      .timetable-card {
+        padding: 0.85rem;
+      }
+      .timetable-sub {
+        font-size: 0.8rem;
+        line-height: 1.45;
+      }
+      .timetable-badge-confirmed {
+        max-width: 100%;
+        white-space: normal;
+      }
+      .timetable-table tbody tr {
+        padding: 0.8rem;
       }
     }
   </style>
@@ -571,8 +703,8 @@
         </div>
       </div>
 
-      <div id="exam-timetable-body" style="overflow-x: auto; margin-top: 0.75rem;">
-        <table class="resource-table" style="margin-top: 0;">
+      <div id="exam-timetable-body">
+        <table class="resource-table timetable-table" style="margin-top: 0;">
           <thead>
             <tr>
               <th>Course Code</th>
@@ -589,7 +721,7 @@
               <td>Ring Theory and Linear Algebra</td>
               <td><span class="course-badge">Theory · 4 Cr</span></td>
               <td>
-                <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.3rem;">
+                <div class="timetable-datetime-wrap">
                   <span class="timetable-badge-confirmed">18 Dec 2026 (Fri)</span>
                   <strong class="timetable-nowrap" style="font-size: 0.84rem;">11:30 AM – 01:00 PM IST</strong>
                 </div>
@@ -611,7 +743,7 @@
               <td>Tensor Analysis</td>
               <td><span class="course-badge">Theory · 3 Cr</span></td>
               <td>
-                <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.3rem;">
+                <div class="timetable-datetime-wrap">
                   <span class="timetable-badge-confirmed">18 Dec 2026 (Fri)</span>
                   <strong class="timetable-nowrap" style="font-size: 0.84rem;">02:00 PM – 03:30 PM IST</strong>
                 </div>
@@ -633,7 +765,7 @@
               <td>Classical Mechanics &amp; Statistical Mechanics</td>
               <td><span class="course-badge">Theory · 4 Cr</span></td>
               <td>
-                <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.3rem;">
+                <div class="timetable-datetime-wrap">
                   <span class="timetable-badge-confirmed">19 Dec 2026 (Sat)</span>
                   <strong class="timetable-nowrap" style="font-size: 0.84rem;">09:00 AM – 10:30 AM IST</strong>
                 </div>
@@ -655,7 +787,7 @@
               <td>Differential Geometry</td>
               <td><span class="course-badge">Theory · 3 Cr</span></td>
               <td>
-                <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.3rem;">
+                <div class="timetable-datetime-wrap">
                   <span class="timetable-badge-confirmed">19 Dec 2026 (Sat)</span>
                   <strong class="timetable-nowrap" style="font-size: 0.84rem;">11:30 AM – 01:00 PM IST</strong>
                 </div>
@@ -677,7 +809,7 @@
               <td>Quantum Mechanics &amp; Spectroscopy</td>
               <td><span class="course-badge">Theory · 4 Cr</span></td>
               <td>
-                <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.3rem;">
+                <div class="timetable-datetime-wrap">
                   <span class="timetable-badge-confirmed">21 Dec 2026 (Mon)</span>
                   <strong class="timetable-nowrap" style="font-size: 0.84rem;">09:00 AM – 10:30 AM IST</strong>
                 </div>
@@ -699,7 +831,7 @@
               <td>Practical: Demonstrative Aspects of Optics &amp; Lasers</td>
               <td><span class="course-badge" style="background: rgba(168, 85, 247, 0.1); border-color: rgba(168, 85, 247, 0.3); color: #c084fc;">Practical · 2 Cr</span></td>
               <td>
-                <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 0.3rem;">
+                <div class="timetable-datetime-wrap">
                   <span class="timetable-badge-confirmed">02 Dec 2026 (Wed)</span>
                   <strong class="timetable-nowrap" style="font-size: 0.84rem;">8:00 AM IST</strong>
                 </div>
