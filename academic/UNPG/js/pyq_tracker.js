@@ -482,6 +482,8 @@
       const explClean = (q.explanation && !q.explanation.startsWith('Verified according to standard university curriculum'))
         ? `<div style="margin-top:6px; font-weight:500; font-size:0.78rem; color:var(--text-secondary);">${escapeHtml(q.explanation)}</div>`
         : '';
+      const rawKey = String(q.answerKey || 'A').trim().toUpperCase();
+      const formattedKey = rawKey === 'MTA' ? 'MTA (Marks to All)' : `Option (${escapeHtml(q.answerKey)})`;
 
       return `
         <article class="q-tracker-card ${isSolved ? 'is-solved' : ''}" data-qid="${escapeHtml(q.id)}">
@@ -522,7 +524,7 @@
             </div>
 
             <div class="q-answer-display">
-              <div><strong>Official Key:</strong> Option (${escapeHtml(q.answerKey)})</div>
+              <div><strong>Official Key:</strong> ${formattedKey}</div>
               ${explClean}
             </div>
           </div>
@@ -933,10 +935,12 @@
       const explText = (q.explanation && !q.explanation.startsWith('Verified according to standard university curriculum'))
         ? `<div style="margin-top:6px; font-size:0.88rem; color:var(--text-secondary);">${escapeHtml(q.explanation)}</div>`
         : '';
+      const rawModalKey = String(q.answerKey || 'A').trim().toUpperCase();
+      const formattedModalKey = rawModalKey === 'MTA' ? 'MTA (Marks to All)' : `Option (${escapeHtml(q.answerKey)})`;
       const ansBox = state.modalRevealed
         ? `
           <div class="q-answer-display revealed" style="margin-top:14px; width:100%; max-width:760px;">
-            <div><strong>Official Answer Key:</strong> Option (${escapeHtml(q.answerKey)}) &nbsp;|&nbsp; +${q.marks} Marks</div>
+            <div><strong>Official Answer Key:</strong> ${formattedModalKey} &nbsp;|&nbsp; +${q.marks} Marks</div>
             ${explText}
           </div>
         `

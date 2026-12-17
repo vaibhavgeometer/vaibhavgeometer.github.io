@@ -389,10 +389,12 @@
       const dLabel = (q.diffInfo && q.diffInfo.isUserTagged && DIFF_DISPLAY[q.diffInfo.level])
         ? DIFF_DISPLAY[q.diffInfo.level].label
         : '—';
+      const rawKey = String(q.answer_key || 'A').trim().toUpperCase();
+      const keyLabel = rawKey === 'MTA' ? 'MTA (All)' : `Option (${rawKey})`;
       return [
         `Q${idx + 1}`,
         `${q.course_code} (${q.year} Q${q.q_num || idx + 1})`,
-        `Option (${q.answer_key || 'A'})`,
+        keyLabel,
         dLabel,
         `+${q.marks}`
       ];

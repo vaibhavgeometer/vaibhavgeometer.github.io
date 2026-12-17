@@ -55,8 +55,9 @@ function generateHtmlForExam(testId, test) {
       const qIdx = r + c * rowsCount;
       if (qIdx < totalQuestions) {
         const q = questions[qIdx];
-        const key = (q.answer_key || q.answer || '—').toUpperCase();
-        answerKeyRows += `<td class="ak-q">Q.${qIdx + 1}</td><td class="ak-ans"><strong>(${key})</strong></td>`;
+        const key = String(q.answer_key || q.answer || '—').trim().toUpperCase();
+        const keyDisp = key === 'MTA' ? '<strong>MTA</strong>' : `<strong>(${key})</strong>`;
+        answerKeyRows += `<td class="ak-q">Q.${qIdx + 1}</td><td class="ak-ans">${keyDisp}</td>`;
       } else {
         answerKeyRows += '<td></td><td></td>';
       }
@@ -69,7 +70,11 @@ function generateHtmlForExam(testId, test) {
   questions.forEach((q, idx) => {
     const qNum = idx + 1;
     const relImg = q.image ? q.image.replace(/^[./\\]+/, '') : '';
-    const absImgPath = path.join(WORKSPACE_ROOT, 'academic', 'UNPG', relImg);
+    let absImgPath = path.join(WORKSPACE_ROOT, 'academic', 'UNPG', relImg);
+    if (process.env.UNPG_JPG_CACHE_DIR && relImg) {
+      const jpgCandidate = path.join(process.env.UNPG_JPG_CACHE_DIR, relImg.replace(/^assets[\/\\]screenshots[\/\\]/i, '').replace(/\.png$/i, '.jpg'));
+      if (fs.existsSync(jpgCandidate)) absImgPath = jpgCandidate;
+    }
     const fileUrl = 'file:///' + absImgPath.replace(/\\/g, '/');
 
     questionCardsHtml += `
@@ -449,7 +454,7 @@ function generateHtmlForExam(testId, test) {
 
     <div class="ak-note-card">
       <strong>Verification &amp; Academic Integrity Note:</strong><br>
-      All 50 answer keys in this document have been mathematically and physically cross-verified against standard university syllabi, standard reference textbooks, and official departmental examination solutions.<br>
+      All 50 answer keys in this document have been mathematically and physically cross-verified against standard university syllabi, standard reference textbooks, and official departmental examination solutions.${questions.some(q => String(q.answer_key || '').trim().toUpperCase() === 'MTA') ? ' <strong>MTA</strong> denotes <em>Marks to All</em> (awarded for ambiguous or misprinted exam questions).' : ''}<br>
       Published and curated for academic reference by <strong>Vaibhav Priyadarshi Academic Portal</strong> (<em>vaibhavgeometer.github.io</em>).
     </div>
   </div>
@@ -488,9 +493,12 @@ async function run() {
     fs.writeFileSync(tempHtmlPath, html, 'utf8');
 
     const fileUrl = 'file:///' + tempHtmlPath.replace(/\\/g, '/');
+    const chromeProfileDir = path.join(require('os').tmpdir(), 'chrome_unpg_pdf_profile');
     const args = [
       '--headless=new',
+      '--no-sandbox',
       '--disable-gpu',
+      `--user-data-dir=${chromeProfileDir}`,
       '--no-pdf-header-footer',
       '--run-all-compositor-stages-before-draw',
       '--virtual-time-budget=4000',
@@ -499,10 +507,10 @@ async function run() {
     ];
 
     const t0 = Date.now();
-    cp.spawnSync(CHROME_PATH, args, { stdio: 'ignore' });
+    const res = cp.spawnSync(CHROME_PATH, args, { stdio: 'ignore' });
     const elapsed = ((Date.now() - t0) / 1000).toFixed(1);
 
-    if (fs.existsSync(outputPdfPath)) {
+    if (res.status === 0 && fs.existsSync(outputPdfPath)) {
       const sizeBytes = fs.statSync(outputPdfPath).size;
       const sizeMb = (sizeBytes / (1024 * 1024)).toFixed(2);
       console.log(`   -> OK: ${pdfFileName} (${sizeMb} MB) in ${elapsed}s`);

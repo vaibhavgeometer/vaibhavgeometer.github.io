@@ -88,10 +88,16 @@
 
       const userAns = state.responses[idx] || null;
       const officialKey = String(q.answer_key || 'A').trim().toUpperCase();
+      const isMta = officialKey === 'MTA' || officialKey.includes('MARKS TO ALL') || officialKey.includes('MARKS FOR ALL');
       let outcome = 'unattempted';
       let delta = 0;
 
-      if (!userAns) {
+      if (isMta) {
+        outcome = 'mta';
+        delta = m;
+        totalMarksEarned += m;
+        correctCount++;
+      } else if (!userAns) {
         outcome = 'unattempted';
         unattemptedCount++;
       } else if (userAns === officialKey) {
@@ -114,7 +120,7 @@
       if (diffStats[lvl]) {
         diffStats[lvl].total++;
         diffStats[lvl].max += m;
-        if (outcome === 'correct') {
+        if (outcome === 'correct' || outcome === 'mta') {
           diffStats[lvl].correct++;
           diffStats[lvl].earned += m;
         } else if (outcome === 'incorrect') {
@@ -298,7 +304,7 @@
 
   function buildReviewCardsHtml(items, filterKey) {
     const filtered = items.filter((it) => {
-      if (filterKey === 'correct') return it.outcome === 'correct';
+      if (filterKey === 'correct') return it.outcome === 'correct' || it.outcome === 'mta';
       if (filterKey === 'incorrect') return it.outcome === 'incorrect';
       if (filterKey === 'unattempted') return it.outcome === 'unattempted';
       if (filterKey === 'diff_easy') return it.diffInfo.level === 'very_easy' || it.diffInfo.level === 'easy';
@@ -315,10 +321,16 @@
       const q = it.q;
       const origNum = q.q_num || it.idx + 1;
       const imgSrc = resolveImgPath(q.image);
-      const pillCls = it.outcome === 'correct' ? 'pill-correct' : (it.outcome === 'incorrect' ? 'pill-incorrect' : 'pill-unattempted');
-      const pillTxt = it.outcome === 'correct'
-        ? `✅ Correct (+${it.delta})`
-        : (it.outcome === 'incorrect' ? '❌ Incorrect (0)' : '⚪ Unattempted (0)');
+      const pillCls = it.outcome === 'mta'
+        ? 'pill-mta'
+        : (it.outcome === 'correct' ? 'pill-correct' : (it.outcome === 'incorrect' ? 'pill-incorrect' : 'pill-unattempted'));
+      const pillTxt = it.outcome === 'mta'
+        ? `🟣 Marks to All (+${it.delta})`
+        : (it.outcome === 'correct'
+          ? `✅ Correct (+${it.delta})`
+          : (it.outcome === 'incorrect' ? '❌ Incorrect (0)' : '⚪ Unattempted (0)'));
+      const isMtaKey = it.officialKey === 'MTA' || it.officialKey.includes('MARKS TO ALL') || it.officialKey.includes('MARKS FOR ALL');
+      const keyDisplay = isMtaKey ? 'MTA (Marks to All)' : `Option (${escapeHtml(it.officialKey)})`;
 
       const diffBadge = window.SEM_DIFFICULTY
         ? window.SEM_DIFFICULTY.getDifficultyBadgeHtml(it.diffInfo, { short: true })
@@ -357,7 +369,7 @@
             </div>
             <div class="review-answer-item">
               <span class="ans-label">Official Answer Key</span>
-              <span class="ans-val key-val">Option (${escapeHtml(it.officialKey)})</span>
+              <span class="ans-val key-val">${keyDisplay}</span>
             </div>
             <div class="review-answer-item">
               <span class="ans-label">Marks Awarded</span>
@@ -385,7 +397,7 @@
 
   window.markCorrectInPyqTracker = function () {
     if (!lastResultContext) return;
-    const correctItems = lastResultContext.evaluatedItems.filter((it) => it.outcome === 'correct');
+    const correctItems = lastResultContext.evaluatedItems.filter((it) => it.outcome === 'correct' || it.outcome === 'mta');
     if (!correctItems.length) return;
     try {
       const key = 'sem_pyq_user_tracker_v1';
