@@ -638,16 +638,23 @@
     if (modal) modal.classList.add('hidden');
   };
 
-  // --- Top-Level Portal Mode Switcher (Exams vs Results) ---
+  // --- Top-Level Portal Mode Switcher (Sem VI Active vs Results vs Sem V Archive) ---
   window.switchPortalMode = function (mode, opts) {
-    const targetMode = mode === 'results' ? 'results' : 'exams';
+    let targetMode = 'sem6';
+    if (mode === 'results') targetMode = 'results';
+    else if (mode === 'exams' || mode === 'archive' || mode === 'sem5' || mode === 'archive-sem5') targetMode = 'exams';
+
+    const sem6Sec = document.getElementById('unpg-sem6-section');
     const examsSec = document.getElementById('unpg-exams-section');
     const resultsSec = document.getElementById('unpg-results-section');
+    const sem6Btn = document.getElementById('portal-mode-sem6-btn');
     const examsBtn = document.getElementById('portal-mode-exams-btn');
     const resultsBtn = document.getElementById('portal-mode-results-btn');
 
+    if (sem6Sec) sem6Sec.classList.toggle('hidden', targetMode !== 'sem6');
     if (examsSec) examsSec.classList.toggle('hidden', targetMode !== 'exams');
     if (resultsSec) resultsSec.classList.toggle('hidden', targetMode !== 'results');
+    if (sem6Btn) sem6Btn.classList.toggle('active', targetMode === 'sem6');
     if (examsBtn) examsBtn.classList.toggle('active', targetMode === 'exams');
     if (resultsBtn) resultsBtn.classList.toggle('active', targetMode === 'results');
 
@@ -656,7 +663,7 @@
     }
 
     if (!opts || !opts.skipHash) {
-      window.location.hash = targetMode;
+      window.location.hash = targetMode === 'exams' ? 'sem5-archive' : targetMode;
     }
 
     if (!opts || !opts.skipScroll) {
@@ -736,7 +743,7 @@
       const p = formatCountdownParts(nearestDiff);
       headerBadge.textContent = `⏳ Next (${nearestCode}): ${p.days}d ${p.hours}h ${p.mins}m ${p.secs}s`;
     } else if (headerBadge && !nearestCode) {
-      headerBadge.textContent = '📅 Session 2026–27';
+      headerBadge.textContent = '✅ Completed · Dec 2026';
     }
   }
 
@@ -774,6 +781,15 @@
     const raw = (window.location.hash || '').replace('#', '').trim().toLowerCase();
     if (!raw) return;
 
+    if (['sem6', '6th-sem', 'sem6-courses', 'sem6-materials'].includes(raw)) {
+      window.switchPortalMode('sem6', { skipHash: true, skipScroll: true });
+      if (raw === 'sem6-courses' || raw === 'sem6-materials') {
+        const el = document.getElementById(raw);
+        if (el) setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
+      }
+      return;
+    }
+
     if (['timetable', 'exam-timetable'].includes(raw)) {
       window.switchPortalMode('exams', { skipHash: true, skipScroll: true });
       setTimeout(() => window.scrollToTimetable(), 60);
@@ -786,7 +802,7 @@
       return;
     }
 
-    if (raw === 'exams') {
+    if (['exams', 'archive', 'sem5', 'sem5-archive', 'archive-sem5'].includes(raw)) {
       window.switchPortalMode('exams', { skipHash: true, skipScroll: true });
       return;
     }
