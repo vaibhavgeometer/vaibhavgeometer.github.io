@@ -776,6 +776,10 @@ body {
   background-color: #e34c26;
 }
 
+.lang-dart {
+  background-color: #00b4ab;
+}
+
 .repo-link-arrow {
   color: var(--text-muted);
   transition: transform 0.2s ease, color 0.2s ease;
